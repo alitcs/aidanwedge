@@ -1,0 +1,260 @@
+/* The moon is the destination; the work traces the ascent toward it. */
+.hero-heading {
+  top: 35%;
+}
+.hero-title {
+  font-size: clamp(88px, 8.6vw, 150px);
+}
+.hero-intro {
+  font-size: 16px;
+}
+.moon-destination {
+  position: absolute;
+  z-index: 4;
+  top: 10%;
+  left: 55%;
+  width: clamp(280px, 32vw, 560px);
+  display: block;
+  mix-blend-mode: screen;
+}
+.moon-visual {
+  display: block;
+  aspect-ratio: 1;
+}
+.moon-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.93;
+  mask-image: radial-gradient(circle closest-side, #000 96%, transparent 100%);
+  transition: opacity 0.8s var(--ease);
+}
+.moon-destination:hover .moon-photo {
+  opacity: 1;
+}
+.moon-destination:focus-visible {
+  outline: none;
+}
+.moon-destination:focus-visible .moon-visual {
+  border-radius: 50%;
+  outline: 1px solid white;
+  outline-offset: 8px;
+}
+.moon-caption {
+  position: absolute;
+  left: 83%;
+  top: 72%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: max-content;
+}
+.moon-caption::before {
+  content: "";
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 9px;
+  width: 42px;
+  height: 1px;
+  background: #ffffff70;
+}
+.moon-caption .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  opacity: 0.7;
+}
+.moon-caption > span:last-child {
+  font-size: 16px;
+  letter-spacing: -0.025em;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 5px;
+  transition: border-color 0.5s;
+}
+.moon-destination:hover .moon-caption > span:last-child {
+  border-color: #ffffff70;
+}
+.marker-film {
+  top: 65%;
+  left: 68%;
+}
+.marker-micros {
+  top: 77%;
+}
+.marker-scripture {
+  top: 87%;
+}
+.cloud-drift {
+  background-image: url("/media/sky-horizon.webp");
+}
+.wordmark:hover .moon-mark {
+  transform: rotate(-12deg);
+}
+.horizon {
+  min-height: 830px;
+  padding: 355px 20px 130px;
+  overflow: hidden;
+  isolation: isolate;
+}
+.horizon-moon {
+  position: absolute;
+  top: 20px;
+  width: clamp(260px, 26vw, 440px);
+  height: auto;
+  z-index: -1;
+  opacity: 0.78;
+  filter: brightness(1.4);
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(circle closest-side, #000 96%, transparent 100%);
+}
+.horizon-kicker {
+  opacity: 0.6;
+  font-size: 10px;
+  margin-bottom: 27px;
+}
+.horizon h2 {
+  font-size: clamp(50px, 6.8vw, 105px);
+  letter-spacing: -0.055em;
+  line-height: 1.07;
+  font-weight: 350;
+}
+.horizon h2 em {
+  font-family: Georgia, serif;
+  letter-spacing: -0.045em;
+}
+.horizon .horizon-description {
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: -0.015em;
+  opacity: 0.7;
+  margin-top: 27px;
+  font-weight: 400;
+}
+.journey-path {
+  height: calc(100% - 570px);
+}
+@media (min-width: 1700px) {
+  .hero-heading {
+    top: 35%;
+  }
+}
+@media (max-width: 1100px) {
+  .moon-destination {
+    left: 55%;
+    width: 34vw;
+    min-width: 255px;
+    top: 12%;
+  }
+  .moon-caption {
+    left: 66%;
+    top: 96%;
+  }
+  .moon-caption::before {
+    width: 25px;
+  }
+  .hero-heading {
+    top: 37%;
+  }
+  .hero-title {
+    font-size: 10.5vw;
+  }
+  .marker-film {
+    left: 62%;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    min-height: 800px;
+  }
+  .moon-destination {
+    left: 35%;
+    top: 11%;
+    width: 57vw;
+    min-width: 0;
+    max-width: 300px;
+  }
+  .moon-caption {
+    left: 58%;
+    top: 95%;
+    gap: 4px;
+  }
+  .moon-caption .eyebrow {
+    font-size: 8px;
+  }
+  .moon-caption > span:last-child {
+    font-size: 12px;
+  }
+  .moon-caption::before {
+    top: 7px;
+    right: calc(100% + 10px);
+    width: 24px;
+  }
+  .hero-heading {
+    top: 43%;
+  }
+  .hero-kicker {
+    margin-bottom: 19px;
+  }
+  .hero-title {
+    font-size: 14.7vw;
+    line-height: 1;
+  }
+  .hero-title .word-mask {
+    display: inline-block;
+  }
+  .hero-title .word-mask:first-child {
+    margin-right: 0.18em;
+  }
+  .hero-title .word-mask:nth-child(2) {
+    margin-left: 0;
+  }
+  .hero-intro {
+    font-size: 13px;
+    margin-top: 19px;
+  }
+  .marker-film {
+    top: 67%;
+    left: auto;
+    right: 35%;
+  }
+  .marker-micros {
+    top: 78%;
+    left: 42%;
+  }
+  .marker-scripture {
+    top: 88%;
+    left: 32%;
+  }
+  .cloud-drift {
+    background-image: url("/media/sky-horizon-mobile.webp");
+  }
+  .horizon {
+    min-height: 700px;
+    padding: 295px var(--page-pad) 90px;
+  }
+  .horizon-moon {
+    top: 30px;
+    width: 250px;
+  }
+  .horizon-kicker {
+    font-size: 9px;
+    margin-bottom: 22px;
+  }
+  .horizon h2 {
+    font-size: 12.5vw;
+  }
+  .horizon .horizon-description {
+    font-size: 14px;
+    margin-top: 23px;
+  }
+  .journey-path {
+    height: calc(100% - 510px);
+  }
+}
+@media (max-width: 380px) {
+  .moon-caption {
+    left: 45%;
+  }
+  .hero-heading {
+    top: 41%;
+  }
+}

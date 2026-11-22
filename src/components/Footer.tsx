@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { site } from "../data/content";
-import { Star } from "./Header";
+import { MoonMark } from "./Header";
 
 export default function Footer({ light = false }: { light?: boolean }) {
   return (
@@ -16,7 +16,7 @@ export default function Footer({ light = false }: { light?: boolean }) {
       </div>
       <div className="footer-bottom">
         <Link to="/" className="footer-name">
-          <Star />
+          <MoonMark />
           Aidan Wedge
         </Link>
         <span>Still on the way.</span>

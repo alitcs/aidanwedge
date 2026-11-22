@@ -21,6 +21,26 @@ export function Star({ className = "" }: { className?: string }) {
   );
 }
 
+export function MoonMark() {
+  return (
+    <svg
+      className="moon-mark"
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d="M20.2 14.4A8.6 8.6 0 0 1 9.6 3.8a8.6 8.6 0 1 0 10.6 10.6Z"
+        stroke="currentColor"
+        strokeWidth="1.15"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export default function Header({
   theme = "sky",
 }: {
@@ -48,13 +68,13 @@ export default function Header({
       className={`site-header theme-${theme} ${menuOpen ? "menu-open" : ""}`}
     >
       <Link className="wordmark" to="/" aria-label="Aidan Wedge, home">
-        <Star />
+        <MoonMark />
         <span>Aidan Wedge</span>
       </Link>
       <span className="header-note">
-        Independent in spirit.
+        An ongoing ascent.
         <br />
-        Open to possibility.
+        Toward what comes next.
       </span>
       <nav className="desktop-nav" aria-label="Main navigation">
         <NavLink to="/index">

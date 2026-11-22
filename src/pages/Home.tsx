@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState } from "react";
+import type { MouseEvent } from "react";
 import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -6,6 +7,7 @@ import { Play, Plus } from "lucide-react";
 import Header, { Star } from "../components/Header";
 import Footer from "../components/Footer";
 import Seo from "../components/Seo";
+import { useSmoothScroll } from "../components/MotionProvider";
 import { getProject, projects } from "../data/content";
 import type { Project } from "../data/content";
 
@@ -85,6 +87,30 @@ function WorkImage({
 
 export default function Home() {
   const root = useRef<HTMLDivElement>(null);
+  const smoothScroll = useSmoothScroll();
+
+  function lookAhead(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+      return;
+    const target = document.getElementById("horizon");
+    if (!target) return;
+    event.preventDefault();
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const focusHorizon = () =>
+      document
+        .getElementById("horizon-heading")
+        ?.focus({ preventScroll: true });
+    history.replaceState(history.state, "", "#horizon");
+    if (smoothScroll?.current && !reduced) {
+      smoothScroll.current.scrollTo(target, {
+        duration: 1.7,
+        onComplete: focusHorizon,
+      });
+    } else {
+      target.scrollIntoView({ behavior: reduced ? "instant" : "smooth" });
+      focusHorizon();
+    }
+  }
   const film = getProject("death-of-the-western-icon");
   const micros = getProject("micros");
   const scripture = getProject("scripture");
@@ -121,6 +147,39 @@ export default function Home() {
           stagger: 0.13,
           delay: 1,
         });
+        gsap.from(".moon-visual", {
+          opacity: 0,
+          scale: 0.92,
+          duration: 2.2,
+          delay: 0.1,
+          ease: "power3.out",
+        });
+        gsap.to(".moon-destination", {
+          yPercent: -18,
+          scale: 1.08,
+          ease: "none",
+          scrollTrigger: {
+            trigger: ".hero",
+            start: "top top",
+            end: "bottom top",
+            scrub: 1.2,
+          },
+        });
+        gsap.fromTo(
+          ".horizon-moon",
+          { yPercent: 10, scale: 0.94 },
+          {
+            yPercent: -8,
+            scale: 1.04,
+            ease: "none",
+            scrollTrigger: {
+              trigger: ".horizon",
+              start: "top bottom",
+              end: "bottom top",
+              scrub: 1.5,
+            },
+          },
+        );
         gsap.to(".sky-photo", {
           scale: 1.09,
           yPercent: -4,
@@ -214,11 +273,11 @@ export default function Home() {
         <picture>
           <source
             media="(max-width: 760px)"
-            srcSet="/media/sky-ascent-mobile.webp"
+            srcSet="/media/sky-horizon-mobile.webp"
           />
           <img
             className="sky-photo"
-            src="/media/sky-ascent.webp"
+            src="/media/sky-horizon.webp"
             alt=""
             fetchPriority="high"
           />
@@ -248,11 +307,31 @@ export default function Home() {
               </span>
             </h1>
             <p className="hero-intro">
-              A collection of things made
-              <br />
-              along the way.
+              The work so far.
+              <br />A future still unfolding.
             </p>
           </div>
+          <a
+            className="moon-destination"
+            href="#horizon"
+            onClick={lookAhead}
+            aria-label="The moon represents the future. Look toward the horizon."
+          >
+            <span className="moon-visual">
+              <img
+                className="moon-photo"
+                src="/media/moon-future.webp"
+                alt=""
+                fetchPriority="high"
+                width="1024"
+                height="1024"
+              />
+            </span>
+            <span className="moon-caption">
+              <span className="eyebrow">The future</span>
+              <span>Still unwritten.</span>
+            </span>
+          </a>
           <div
             className="sky-projects"
             aria-label="Explore featured collections"
@@ -287,9 +366,6 @@ export default function Home() {
             </span>
             View work index
           </Link>
-          <span className="moon-note" aria-hidden="true">
-            Somewhere, someday.
-          </span>
         </section>
 
         <div className="journey" id="journey">
@@ -449,17 +525,36 @@ export default function Home() {
               </div>
             </section>
           )}
-          <div className="journey-outro">
-            <span className="outro-dot" />
-            <p>
-              And the journey
+          <section
+            className="journey-outro horizon"
+            id="horizon"
+            aria-labelledby="horizon-heading"
+          >
+            <img
+              className="horizon-moon"
+              src="/media/moon-future.webp"
+              alt=""
+              loading="lazy"
+              width="1024"
+              height="1024"
+            />
+            <span className="eyebrow horizon-kicker">
+              Everything still to come
+            </span>
+            <h2 id="horizon-heading" tabIndex={-1}>
+              The future is
               <br />
-              <em>continues.</em>
+              <em>still unwritten.</em>
+            </h2>
+            <p className="horizon-description">
+              More stories to tell.
+              <br />
+              More sky to grow into.
             </p>
             <Link className="text-link" to="/index">
               Explore all work
             </Link>
-          </div>
+          </section>
         </div>
       </main>
       <Footer />

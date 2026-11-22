@@ -2,6 +2,8 @@
 
 A photographic, scroll-driven portfolio built with React, TypeScript, Vite, Tailwind CSS, GSAP/ScrollTrigger, Lenis, Motion, and React Router.
 
+The moon is the visual destination and symbol of future work. A separate photographic moon layer dominates the responsive hero, moves independently as visitors scroll, and links to the closing horizon section. The crescent mark also appears in navigation, the footer, and favicon. `src/moon.css` contains the moon composition; `node scripts/preview-moon.mjs` checks its responsive bounds and horizon navigation.
+
 ## Run locally
 
 Requires Node.js 22.12 or newer (Node.js 24 recommended).
