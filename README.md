@@ -20,6 +20,41 @@ npm run build
 npm run preview
 ```
 
+## Owner authentication
+
+Visit `/admin` to sign in with a manually provisioned Cognito account. The current
+public browser configuration is in `src/auth/config.ts`; `.env.example` documents
+the two optional Vite overrides for another site. No AWS access keys or client
+secret belong in the frontend. Vite environment values are included at build time.
+
+The owner account must belong to the exact `Admins` group in the Ohio user pool.
+Public self-registration must remain disabled in Cognito. The app uses Amplify
+Auth with SRP, supports changing an administrator-issued temporary password on
+first login, and verifies the access token's signature, issuer, application ID,
+type, expiry, and group before showing the shared admin toolbar. Other signed-in
+accounts see an access-denied message. Additional challenges such as MFA need UI
+support before enabling them in this pool. Expired temporary passwords can be
+reissued through the Cognito console; password recovery UI is deferred.
+
+The toolbar is authentication-only. Content remains static and there are no
+editing operations yet. Future backend writes must independently validate access
+tokens and the `Admins` permission; frontend controls do not secure an API.
+Group removal takes effect when a new token is issued or the existing token
+expires (currently up to one hour). Browser sessions use Amplify's default local
+storage, so sign out on shared devices. No tokens or passwords are logged or
+rendered by the app.
+
+On Netlify, use `npm run build`, publish `dist`, and allow the `public/_redirects`
+SPA fallback to handle direct `/admin` visits. No OAuth callback URL is required
+for this form-based login. This change does not provision or publish AWS/Netlify
+resources.
+
+With the dev/preview server running, `npm run test:auth` runs browser scenarios
+against local Cognito and signing-key fixtures, including first-login password
+change, session restoration, unauthorized accounts, tampered tokens, wrong client
+IDs, and logout. These tests never call AWS. Separately verify the actual owner
+login, password change, refresh, and logout locally without sharing credentials.
+
 ## Content
 
 `src/data/content.ts` holds all verified content: 31 records, four collections, seven complete essays, the complete Lore narrative, media, contact details, legacy aliases, and original homepage photographs. `research/CONTENT-AUDIT.md` documents the crawl of all 38 original sitemap URLs, each migrated title and relationship, original sources, and known media limitations.

@@ -12,10 +12,12 @@ import { MotionProvider } from "./components/MotionProvider";
 import { legacyAliases, getProject } from "./data/content";
 import Header from "./components/Header";
 import Home from "./pages/Home";
+import AdminToolbar from "./components/AdminToolbar";
 
 const IndexPage = lazy(() => import("./pages/IndexPage"));
 const ProjectPage = lazy(() => import("./pages/ProjectPage"));
 const About = lazy(() => import("./pages/About"));
+const Admin = lazy(() => import("./pages/Admin"));
 
 function LegacyPage() {
   const { "*": path = "" } = useParams();
@@ -70,6 +72,7 @@ function AnimatedRoutes() {
             <Route path="/" element={<Home />} />
             <Route path="/index" element={<IndexPage />} />
             <Route path="/about" element={<About />} />
+            <Route path="/admin" element={<Admin />} />
             <Route path="/project/:slug" element={<ProjectPage />} />
             <Route path="*" element={<LegacyPage />} />
           </Routes>
@@ -86,6 +89,7 @@ export default function App() {
         Skip to content
       </a>
       <AnimatedRoutes />
+      <AdminToolbar />
     </MotionProvider>
   );
 }

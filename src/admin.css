@@ -1,0 +1,17 @@
+.admin-page { min-height: 100svh; }
+.admin-main { width: min(100%, 780px); margin: 0 auto; padding: 180px 24px 100px; }
+.admin-main > h1 { font-size: clamp(2.8rem, 8vw, 5.4rem); font-weight: 400; letter-spacing: -.065em; line-height: 1.05; margin: 20px 0 42px; }
+.admin-card { padding: clamp(24px, 5vw, 42px); margin-bottom: 32px; border: 1px solid #20364a30; background: #ffffff65; border-radius: 4px; }
+.admin-card h2 { font-size: 1.35rem; font-weight: 500; margin: 0 0 14px; letter-spacing: -.025em; }
+.admin-card p { font-size: .95rem; line-height: 1.65; margin: 0 0 26px; }
+.admin-card label { display: block; font-size: .85rem; margin: 20px 0 8px; }
+.admin-card input { display: block; width: 100%; padding: 13px 15px; border: 1px solid #20364a55; border-radius: 3px; color: #20364a; background: white; }
+.admin-card input:focus-visible { outline: 2px solid #20364a; outline-offset: 3px; }
+.admin-primary { display: inline-block; padding: 13px 22px; margin-top: 24px; background: #20364a; color: white; border-radius: 3px; text-align: center; }
+.admin-secondary { display: inline-block; padding: 13px 0; margin: 16px 0 0 20px; text-decoration: underline; text-underline-offset: 4px; }
+.admin-primary:disabled, .admin-secondary:disabled { opacity: .55; }
+.admin-card .admin-error { color: #8b2323; margin: 24px 0 0; }
+.admin-toolbar { position: fixed; z-index: 100; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; width: max-content; max-width: calc(100% - 32px); padding: 14px 20px; background: #20364a; color: white; box-shadow: 0 4px 24px #0003; border: 1px solid #ffffff50; border-radius: 5px; font-size: .8rem; }
+.admin-toolbar > span:first-child { font-weight: 600; }
+.admin-toolbar a, .admin-toolbar button { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 600px) { .admin-main { padding-top: 140px; } .admin-secondary { margin-left: 12px; } }
