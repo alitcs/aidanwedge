@@ -1,0 +1,171 @@
+@font-face {
+  font-family: Plex;
+  src: url(assets/ibm-plex-mono.woff2);
+}
+@font-face {
+  font-family: Bodoni;
+  src: url(assets/bodoni-moda.woff2);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #090909;
+  color: #fff;
+  font:
+    12px Plex,
+    monospace;
+  user-select: none;
+}
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100dvh;
+  touch-action: none;
+  cursor: crosshair;
+  outline: none;
+}
+nav,
+#hint,
+output {
+  position: fixed;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  background: #121315dd;
+  border: 1px solid #ffffff36;
+  box-shadow: 0 4px 28px #0002;
+  backdrop-filter: blur(16px);
+  border-radius: 28px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  max-width: 96vw;
+  white-space: nowrap;
+}
+nav[hidden],
+output:empty {
+  display: none;
+}
+button,
+select {
+  cursor: pointer;
+  color: inherit;
+  border: 0;
+  background: none;
+  font: inherit;
+  touch-action: manipulation;
+}
+button {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  font: 14px Plex;
+}
+button:hover,
+label:hover {
+  background: #ffffff1f;
+}
+button:focus-visible,
+label:focus-within {
+  outline: 2px solid #ffc884;
+}
+button[aria-pressed="true"] {
+  color: #151515;
+  background: #f8f7ee;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.4;
+}
+label {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  height: 37px;
+  gap: 9px;
+  border-radius: 6px;
+  padding: 0 5px;
+}
+#pos {
+  color: #c0beb7;
+  font-size: 11px;
+}
+#name {
+  max-width: 30vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  color: black;
+}
+i {
+  height: 17px;
+  border-left: 1px solid #fff4;
+  margin: 0 5px;
+}
+#hint,
+output {
+  opacity: 0;
+  pointer-events: none;
+  padding: 10px;
+  font-size: 11px;
+}
+output {
+  opacity: 1;
+  bottom: 50%;
+}
+#hint.show {
+  animation: fade 2s both;
+}
+@keyframes fade {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (max-width: 660px) {
+  nav {
+    display: grid;
+    width: min(94vw, 365px);
+    grid-template-columns: repeat(7, 1fr);
+    justify-items: center;
+    border-radius: 20px;
+    padding: 3px 5px 6px;
+    bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  label {
+    grid-column: 1/-1;
+    grid-row: 1;
+    max-width: 100%;
+    height: 31px;
+  }
+  #name {
+    max-width: 62vw;
+    font-size: 11px;
+  }
+  button {
+    height: 40px;
+    width: 40px;
+  }
+  i {
+    display: none;
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <title>Art Direction Lab</title
+  ><link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+  <main>
+    <canvas
+      tabindex="0"
+      aria-label="Interactive artwork. Move, drag, or hold. Use arrow keys to change image, A or B for variants, H for controls and space to pause."
+    ></canvas
+    ><output role="alert"></output>
+  </main>
+  <nav aria-label="Exhibition controls">
+    <button id="prev" title="Previous image (←)">
+      <svg><path d="M13 4L7 10l6 6" /></svg>
+    </button>
+    <label
+      ><span id="pos"></span><span id="name"></span><svg><path d="M6 8l4 4 4-4" /></svg>
+      <select aria-label="Choose image"></select
+    ></label>
+    <button id="next" title="Next image (→)">
+      <svg><path d="M7 4l6 6-6 6" /></svg>
+    </button>
+    <i></i>
+    <button id="a" title="Original (A)">A</button><button id="b" title="Interpretation (B)">B</button>
+    <i></i>
+    <button id="replay" title="Replay (R)">
+      <svg><path d="M4 8a6.3 6.3 0 1 1 .6 5M4 3v5h5" /></svg>
+    </button>
+    <button id="play" title="Pause (Space)">
+      <svg><path /></svg>
+    </button>
+    <button id="hide" title="Hide controls (H or double tap to restore)">
+      <svg>
+        <path d="M2 10Q10 -2 18 10Q10 22 2 10ZM3 17L17 3" />
+        <circle cx="10" cy="10" r="2" />
+      </svg>
+    </button>
+  </nav>
+  <div id="hint" role="status">Double tap or press H to restore controls</div>
+  <script type="module" src="room.js"></script>
+</html>

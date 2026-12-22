@@ -8,3 +8,10 @@ research/raw/
 test-results/
 *.tsbuildinfo
 __pycache__/
+.local-data/
+.terraform/
+*.tfstate*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+*.pem

@@ -1,0 +1,5 @@
+{
+  "formatter": { "indentStyle": "space", "lineWidth": 110, "enabled": true },
+  "linter": { "rules": { "suspicious": { "noArrayIndexKey": "warn" } } },
+  "javascript": { "formatter": { "semicolons": "asNeeded" } }
+}

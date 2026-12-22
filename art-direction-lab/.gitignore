@@ -1,0 +1,5 @@
+node_modules/
+review/
+www/assets/
+www/list.json
+*.log

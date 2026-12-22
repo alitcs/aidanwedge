@@ -1,0 +1,6 @@
+domain = "portfolio.example.com"
+certificate_arn = "arn:aws:acm:ca-central-1:000000000000:certificate/REPLACE"
+login_prefix = "replace-unique-host"
+image = "000000000000.dkr.ecr.ca-central-1.amazonaws.com/aidan-studio@sha256:REPLACE"
+db_secret_arn = "arn:aws:secretsmanager:ca-central-1:000000000000:secret:REPLACE"
+desired_count = 0

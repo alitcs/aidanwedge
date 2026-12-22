@@ -1,0 +1,24 @@
+{
+  "name": "art-direction-lab",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "sync": "node sync.mjs",
+    "test": "node inventory.test.mjs && node check.mjs",
+    "review": "node review.mjs",
+    "sheet": "node sheet.mjs",
+    "motion": "node motion.mjs",
+    "browser": "node install-browser.mjs",
+    "format": "prettier --write *.mjs \"www/**/*.js\" www/index.html www/style.css"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5",
+    "playwright": "^1.58.0",
+    "@fontsource/bodoni-moda": "^5.2.0",
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "prettier": "^3.7.0"
+  }
+}

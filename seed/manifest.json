@@ -1,0 +1,1403 @@
+[
+  {
+    "path": "/home-page",
+    "id": "W1139986605",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "655699ae490afb0042007e3fa72d25f2a52ff358d79616ec0dab550783cf71c1",
+    "title": "Home Page",
+    "seo": "Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [
+      {
+        "name": "IMG_2032.png",
+        "hash": "L3086624869297390052368307480770",
+        "width": 4029,
+        "height": 2266,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/L3086624869297390052368307480770/IMG_2032.png",
+        "destination": "/media/original-home-1.jpg"
+      },
+      {
+        "name": "IMG_3551.png",
+        "hash": "Q3086624869315836796442017032386",
+        "width": 4032,
+        "height": 2268,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/Q3086624869315836796442017032386/IMG_3551.png",
+        "destination": "/media/original-home-2.jpg"
+      },
+      {
+        "name": "IMG_5309.png",
+        "hash": "U3086624869352730284589436135618",
+        "width": 3967,
+        "height": 2231,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/U3086624869352730284589436135618/IMG_5309.png",
+        "destination": "/media/original-home-3.jpg"
+      },
+      {
+        "name": "IMG_5675.png",
+        "hash": "A3086624869371177028663145687234",
+        "width": 2069,
+        "height": 1164,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/A3086624869371177028663145687234/IMG_5675.png",
+        "destination": "/media/original-home-4.jpg"
+      },
+      {
+        "name": "IMG_3627.png",
+        "hash": "T3086624869334283540515726584002",
+        "width": 4029,
+        "height": 2266,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/T3086624869334283540515726584002/IMG_3627.png",
+        "destination": "/media/original-home-5.jpg"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "settings",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/",
+    "targets": [
+      "settings"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/",
+    "id": "W1139986605",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "655699ae490afb0042007e3fa72d25f2a52ff358d79616ec0dab550783cf71c1",
+    "title": "Home Page",
+    "seo": "Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [
+      {
+        "name": "IMG_2032.png",
+        "hash": "L3086624869297390052368307480770",
+        "width": 4029,
+        "height": 2266,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/L3086624869297390052368307480770/IMG_2032.png",
+        "destination": "/media/original-home-1.jpg"
+      },
+      {
+        "name": "IMG_3551.png",
+        "hash": "Q3086624869315836796442017032386",
+        "width": 4032,
+        "height": 2268,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/Q3086624869315836796442017032386/IMG_3551.png",
+        "destination": "/media/original-home-2.jpg"
+      },
+      {
+        "name": "IMG_5309.png",
+        "hash": "U3086624869352730284589436135618",
+        "width": 3967,
+        "height": 2231,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/U3086624869352730284589436135618/IMG_5309.png",
+        "destination": "/media/original-home-3.jpg"
+      },
+      {
+        "name": "IMG_5675.png",
+        "hash": "A3086624869371177028663145687234",
+        "width": 2069,
+        "height": 1164,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/A3086624869371177028663145687234/IMG_5675.png",
+        "destination": "/media/original-home-4.jpg"
+      },
+      {
+        "name": "IMG_3627.png",
+        "hash": "T3086624869334283540515726584002",
+        "width": 4029,
+        "height": 2266,
+        "mime": "image/png",
+        "src": "https://freight.cargo.site/t/original/i/T3086624869334283540515726584002/IMG_3627.png",
+        "destination": "/media/original-home-5.jpg"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "settings",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/",
+    "targets": [
+      "settings"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/left-nav-(desktop)",
+    "id": "M4241487291",
+    "hash": "c6f336e302e7ead80d62a96c2c78217887f5fe4a511617e532372c43616cbcf3",
+    "fingerprint": "5c2fa5eed116b8f5c90a47bb3267df3f158a7ee2644027be6f287bb0b6706e94",
+    "title": "Left Nav (desktop)",
+    "seo": "Left Nav (desktop) — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [
+      {
+        "name": "Death of the Western Icon | A Film by Aidan Wedge",
+        "hash": "S2925865307544777625430638749890",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://youtu.be/lIWeb_kX9N0?si=RT7PZQPcE-DGpSW_",
+        "thumb": "https://i.ytimg.com/vi/lIWeb_kX9N0/hqdefault.jpg",
+        "destination": "death-of-the-western-icon"
+      }
+    ],
+    "links": [
+      "home-page",
+      "mailto:crackshotdude007@gmail.com",
+      "https://www.instagram.com/crackshotdude007/",
+      "death-of-the-western-icon",
+      "death-of-the-western-icon",
+      "rollout",
+      "lore",
+      "micros",
+      "scripture",
+      "bio"
+    ],
+    "children": [],
+    "dest": "settings",
+    "textHash": "fd9ed311db008bcd2fed962f24ba8e791e90b376bca161ee69821d20155f82fe",
+    "canonical": "/",
+    "targets": [
+      "settings"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/death-of-the-western-icon",
+    "id": "Q3128298087",
+    "hash": "20c1277ff19fe1031ded1cf6e5b5d9b0543ffa20c478e026da36521121e5b3ea",
+    "fingerprint": "faf62ea02d9a5ea48597d5de45e707ea384fc03d9a54df91fbf62c07f08ebc10",
+    "title": "Death of the Western Icon",
+    "seo": "Death of the Western Icon — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/lIWeb_kX9N0?si=nxaYBOjq0F_NrPR4",
+        "width": 200,
+        "height": 113,
+        "destination": "death-of-the-western-icon",
+        "resolved": "https://www.youtube.com/embed/lIWeb_kX9N0?si=nxaYBOjq0F_NrPR4",
+        "poster": "/media/film-title.jpg"
+      }
+    ],
+    "images": [
+      {
+        "name": "thumb-Large.jpg",
+        "hash": "F2925961508385033177017470183618",
+        "width": 1280,
+        "height": 720,
+        "mime": "image/jpeg",
+        "src": "https://freight.cargo.site/t/original/i/F2925961508385033177017470183618/thumb-Large.jpg",
+        "destination": "/media/film-title.jpg"
+      },
+      {
+        "name": "Death of the Western Icon | A Film by Aidan Wedge",
+        "hash": "O3238165158894251805814370625730",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/lIWeb_kX9N0?si=nxaYBOjq0F_NrPR4",
+        "thumb": "https://i.ytimg.com/vi/lIWeb_kX9N0/hqdefault.jpg",
+        "destination": "death-of-the-western-icon"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "death-of-the-western-icon",
+    "textHash": "131a033603b1da68d997229f4fed01eb730dd3dd43839516b5a86435808c6a26",
+    "canonical": "/work/death-of-the-western-icon",
+    "targets": [
+      "death-of-the-western-icon"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/rollout",
+    "id": "N3041009384",
+    "hash": "5068fecd8495e592d2638ad618b9352abe1bd4f5ba09ffa7afbdb4fcda0ec658",
+    "fingerprint": "f1dd9c3603315fb118fe829a91339d5fcbdad34bcc206c405d3cd9a6b3d6cd8c",
+    "title": "Rollout",
+    "seo": "Rollout — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "retrospective-1",
+      "the-gift-of-fire-1",
+      "the-divine-punishment-1",
+      "pandora’s-box-1",
+      "the-release-of-evil-1",
+      "the-allegory-of-the-cave-1",
+      "as-above,-so-below",
+      "the-last-real-rockstar"
+    ],
+    "children": [],
+    "dest": "rollout",
+    "textHash": "f30339e50c073953ce835bf9a5d4ed8a6f3a7785f997fa4e8ebf4cf9d191888c",
+    "canonical": "/collections/rollout",
+    "targets": [
+      "rollout"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/trailers-1",
+    "id": "A1308342288",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "caa34b60737d0296ca397bd57b69bac65f7e912ad5dbcfcf185b1ac23c6a7fa8",
+    "title": "Trailers",
+    "seo": "Trailers — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [],
+    "children": [
+      "retrospective-1",
+      "the-gift-of-fire-1",
+      "the-divine-punishment-1",
+      "pandora’s-box-1",
+      "the-release-of-evil-1",
+      "the-allegory-of-the-cave-1",
+      "as-above,-so-below",
+      "the-last-real-rockstar"
+    ],
+    "dest": "rollout",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/collections/rollout",
+    "targets": [
+      "rollout"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/trailers",
+    "id": "P4078759712",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "f7d7a08319717267ef3dc100da4410732ef4861e4b7520f8811cd6ab457a4855",
+    "title": "Trailers",
+    "seo": "Trailers — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [],
+    "children": [
+      "as-above,-so-below-(good-evil)",
+      "the-allegory-of-the-cave",
+      "the-release-of-evil",
+      "pandora’s-box",
+      "the-divine-punishment",
+      "the-gift-of-fire",
+      "retrospective"
+    ],
+    "dest": "earlier-cuts",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/collections/earlier-cuts",
+    "targets": [
+      "earlier-cuts"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/lore",
+    "id": "M2973263249",
+    "hash": "71d27dc7e7ba9aefa23ad4896e1a1c93c14a5674c44496617d138583adbc354f",
+    "fingerprint": "f4a085a481a43461e829ed9672f78392dcc7b5dfb1c9011b907d16309e1a6df6",
+    "title": "Lore",
+    "seo": "Lore — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "lore",
+    "textHash": "3cea71971e461e4dcdd4bf732fe4f64be047cc848a3865a66490c78cf46e2062",
+    "canonical": "/lore",
+    "targets": [
+      "lore"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/micros",
+    "id": "A2051945748",
+    "hash": "6dfe87f8c5b28d2c018655991466fb17abcfe017314691285f2cdee570113e36",
+    "fingerprint": "18cd0b09911d5ea355431ebbb05c40e09427875e9b4693ad4c374a05340791db",
+    "title": "Micros",
+    "seo": "Micros — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/OY1_T04u2C0?si=a87JhyDEO-7YUWJ1",
+        "width": 200,
+        "height": 113,
+        "destination": "perfect-blue",
+        "resolved": "https://www.youtube.com/embed/OY1_T04u2C0?si=a87JhyDEO-7YUWJ1",
+        "poster": "/media/perfect-blue.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/0U78ugbtjnw?si=LcSqIas7LiS_5lSC",
+        "width": 200,
+        "height": 113,
+        "destination": "coil",
+        "resolved": "https://www.youtube.com/embed/0U78ugbtjnw?si=LcSqIas7LiS_5lSC",
+        "poster": "/media/coil.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/syx1wacEu8U?si=jk1l6mVO6GsuXNlW",
+        "width": 560,
+        "height": 315,
+        "destination": "coyote",
+        "resolved": "https://www.youtube.com/embed/syx1wacEu8U?si=jk1l6mVO6GsuXNlW",
+        "poster": "/media/coyote.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/pw1Tev7JoVA?si=MlMqHF2Fsaij2BbG",
+        "width": 200,
+        "height": 113,
+        "destination": "spark",
+        "resolved": "https://www.youtube.com/embed/pw1Tev7JoVA?si=MlMqHF2Fsaij2BbG",
+        "poster": "/media/spark.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/sNmkEG7BXPo?si=um103fMJEq_rc85Z",
+        "width": 200,
+        "height": 113,
+        "destination": "doppler",
+        "resolved": "https://www.youtube.com/embed/sNmkEG7BXPo?si=um103fMJEq_rc85Z",
+        "poster": "/media/doppler.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/U3sfjyyGk8A?si=wzrtQRohp8HCrHi5",
+        "width": 200,
+        "height": 113,
+        "destination": "harder-to-reach-than-god",
+        "resolved": "https://www.youtube.com/embed/U3sfjyyGk8A?si=wzrtQRohp8HCrHi5",
+        "poster": "/media/harder-to-reach-than-god.jpg"
+      },
+      {
+        "src": "https://www.youtube.com/embed/o7JR8y4c9Ic?si=kkeXWzKohT2FX0fU",
+        "width": 200,
+        "height": 113,
+        "destination": "caustic",
+        "resolved": "https://www.youtube.com/embed/o7JR8y4c9Ic?si=kkeXWzKohT2FX0fU",
+        "poster": "/media/caustic.jpg"
+      }
+    ],
+    "images": [
+      {
+        "name": "Perfect Blue",
+        "hash": "A3224251276352016178996713121986",
+        "width": 200,
+        "height": 150,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/OY1_T04u2C0?si=EDkOmO2PVncF0GJz",
+        "thumb": "https://i.ytimg.com/vi/OY1_T04u2C0/hqdefault.jpg",
+        "destination": "perfect-blue"
+      },
+      {
+        "name": "Perfect Blue",
+        "hash": "M3224255215930914280777103993026",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/OY1_T04u2C0?si=a87JhyDEO-7YUWJ1",
+        "thumb": "https://i.ytimg.com/vi/OY1_T04u2C0/hqdefault.jpg",
+        "destination": "perfect-blue"
+      },
+      {
+        "name": "Coil",
+        "hash": "M3224264821703955783551916992706",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/0U78ugbtjnw?si=LcSqIas7LiS_5lSC",
+        "thumb": "https://i.ytimg.com/vi/0U78ugbtjnw/hqdefault.jpg",
+        "destination": "coil"
+      },
+      {
+        "name": "Spark",
+        "hash": "H3224265500267436534957773187266",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/pw1Tev7JoVA?si=MlMqHF2Fsaij2BbG",
+        "thumb": "https://i.ytimg.com/vi/pw1Tev7JoVA/hqdefault.jpg",
+        "destination": "spark"
+      },
+      {
+        "name": "Doppler",
+        "hash": "W3224266918434674177674391873730",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/sNmkEG7BXPo?si=um103fMJEq_rc85Z",
+        "thumb": "https://i.ytimg.com/vi/sNmkEG7BXPo/hqdefault.jpg",
+        "destination": "doppler"
+      },
+      {
+        "name": "Harder To Reach Than God",
+        "hash": "J3224267165971532902782865008834",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/U3sfjyyGk8A?si=wzrtQRohp8HCrHi5",
+        "thumb": "https://i.ytimg.com/vi/U3sfjyyGk8A/hqdefault.jpg",
+        "destination": "harder-to-reach-than-god"
+      },
+      {
+        "name": "Caustic",
+        "hash": "D3224267402698599600697540896962",
+        "width": 200,
+        "height": 113,
+        "mime": "text/uri-list",
+        "src": "https://www.youtube.com/embed/o7JR8y4c9Ic?si=kkeXWzKohT2FX0fU",
+        "thumb": "https://i.ytimg.com/vi/o7JR8y4c9Ic/hqdefault.jpg",
+        "destination": "caustic"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "micros",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/collections/micros",
+    "targets": [
+      "micros",
+      "perfect-blue",
+      "coil",
+      "coyote",
+      "spark",
+      "doppler",
+      "harder-to-reach-than-god",
+      "caustic"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/render",
+    "id": "Z3954145852",
+    "hash": "d4b321ad3f8018fbf4173e9829f60278bdc36e7e6eb114eba698cf665f8106b2",
+    "fingerprint": "e876032aafb601e3b1868a7be673abac0557e15e5b8d9a01322a5abc7fac9284",
+    "title": "Render",
+    "seo": "Render — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/H2926119502589755442703043684546/ceru.mp4",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/H2926119502589755442703043684546/ceru.mp4",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/F2926118899159863303516191221954/without.mov",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/F2926118899159863303516191221954/without.mov",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/C2926114712745082751428290177218/tk1.mov",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/C2926114712745082751428290177218/tk1.mov",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/N2926127742713439680612331448514/test3_1.mp4",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/N2926127742713439680612331448514/test3_1.mp4",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/Y2926121680190999855968192850114/lockedin22.mp4",
+        "width": 1080,
+        "height": 1920,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/Y2926121680190999855968192850114/lockedin22.mp4",
+        "poster": "https://freight.cargo.site/w/1000/i/C2926121684359964016626551515330/lockedin22.jpg"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/D2926124370667069750580005595330/color.mov",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/D2926124370667069750580005595330/color.mov",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/H2926108440354035600190582843586/test-1.mov",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/H2926108440354035600190582843586/test-1.mov",
+        "poster": "Derived on transfer"
+      },
+      {
+        "src": "https://freight.cargo.site/original/i/M2926111777167124349437665110210/terminal-1.mov",
+        "width": 720,
+        "height": 1280,
+        "destination": "render",
+        "resolved": "https://freight.cargo.site/t/original/i/M2926111777167124349437665110210/terminal-1.mov",
+        "poster": "https://freight.cargo.site/w/1000/i/Y2926111779952582704567807404226/terminal-1.jpg"
+      }
+    ],
+    "images": [
+      {
+        "name": "terminal-1.mov",
+        "hash": "A2926105341725306330681231042754",
+        "width": 720,
+        "height": 1280,
+        "mime": "video/quicktime",
+        "src": "https://freight.cargo.site/t/original/i/A2926105341725306330681231042754/terminal-1.mov",
+        "thumb": "Y2926105346816607695025067288770",
+        "destination": "Metadata only · unused upload retained for review"
+      },
+      {
+        "name": "terminal-1.mov",
+        "hash": "M2926111777167124349437665110210",
+        "width": 720,
+        "height": 1280,
+        "mime": "video/quicktime",
+        "src": "https://freight.cargo.site/t/original/i/M2926111777167124349437665110210/terminal-1.mov",
+        "thumb": "Y2926111779952582704567807404226",
+        "destination": "render"
+      },
+      {
+        "name": "lockedin22.mp4",
+        "hash": "Y2926121680190999855968192850114",
+        "width": 1080,
+        "height": 1920,
+        "mime": "video/mp4",
+        "src": "https://freight.cargo.site/t/original/i/Y2926121680190999855968192850114/lockedin22.mp4",
+        "thumb": "C2926121684359964016626551515330",
+        "destination": "render"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "render",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/work/render",
+    "targets": [
+      "render"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/scripture",
+    "id": "P1241708492",
+    "hash": "16fbc210f4e625ecb70448e7c22676265a8c5d6c6484d0ffe932e2988488a1e5",
+    "fingerprint": "42824b61fd4f98f9a1791b8a976be9884ebaf0687afd81bdbc1d235b2a2a9895",
+    "title": "Scripture",
+    "seo": "Scripture — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "other-side-of-embarrassment",
+      "the-want-to-be-wanted",
+      "copy-paste-consume",
+      "burger-music-stifles",
+      "the-over-optimization-of-everything",
+      "the-future-of-art-metaphysics",
+      "monoculture-exists,-and-always-will"
+    ],
+    "children": [],
+    "dest": "scripture",
+    "textHash": "1631fbd45677f3838e76c07db4a7c8cc45aa154558f4247296c98396b938765b",
+    "canonical": "/collections/scripture",
+    "targets": [
+      "scripture"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/writings",
+    "id": "D1458493634",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "c33bab25631265ab50053ae7dab55f1802e8ca3274eb92bfd654fb89201691b4",
+    "title": "Writings",
+    "seo": "Writings — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [],
+    "children": [
+      "other-side-of-embarrassment",
+      "the-want-to-be-wanted",
+      "copy-paste-consume",
+      "burger-music-stifles",
+      "the-over-optimization-of-everything",
+      "the-future-of-art-metaphysics",
+      "monoculture-exists,-and-always-will"
+    ],
+    "dest": "scripture",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/collections/scripture",
+    "targets": [
+      "scripture"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/clients",
+    "id": "I3473219353",
+    "hash": "ed4be390dd79227c6dbff1908ac90b4a935e4bf3cd555925fff3f5aa815c2d82",
+    "fingerprint": "223f77fa6d481f0a19c5ea9900ae664090cbccaf26a90791532c6ba36a4bb53a",
+    "title": "Clients",
+    "seo": "Clients — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "lior-iliaev",
+      "first-class-fest"
+    ],
+    "children": [],
+    "dest": "clients",
+    "textHash": "854bcf3061ab34c8ad04448a793540bd307b8bf53d3d493bf573a4eef8da3173",
+    "canonical": "/collections/clients",
+    "targets": [
+      "clients"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/people",
+    "id": "Z0553991478",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "224468c945a00c4d722d472ac18223845399782869d55f0f35162c4bf2faab97",
+    "title": "People",
+    "seo": "People — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [],
+    "children": [
+      "lior-iliaev",
+      "first-class-fest"
+    ],
+    "dest": "clients",
+    "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canonical": "/collections/clients",
+    "targets": [
+      "clients"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/lior-iliaev",
+    "id": "X3051570118",
+    "hash": "cba71563791d6b0c0a6fe5c3d2989319cb6a59c7b14023b9403daa0ecb4c4f84",
+    "fingerprint": "b12166c9e1cf45b8039cb51b6e4362bdcbf099c2d2437cdca5d691408e85078b",
+    "title": "Lior Iliaev",
+    "seo": "Lior Iliaev — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://youtu.be/PeoyboJKsRo?si=zrxPR0mSXTIWKngi",
+        "width": 400,
+        "height": 226,
+        "destination": "lior-iliaev",
+        "resolved": "https://youtu.be/PeoyboJKsRo?si=zrxPR0mSXTIWKngi",
+        "poster": "/media/lior-iliaev.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "clients"
+    ],
+    "children": [],
+    "dest": "lior-iliaev",
+    "textHash": "d6076b87beca0ee5ae2c22023ac341625e394598cc11363eb2e0a64f7ca718c3",
+    "canonical": "/work/lior-iliaev",
+    "targets": [
+      "lior-iliaev"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/first-class-fest",
+    "id": "H2603364843",
+    "hash": "478de6655e707f5555aa677965295d1e92f52220fef4285748b6c0f17078d77e",
+    "fingerprint": "a04b4dc92e4b5bdd6e10d8ce46cc9500d8e583c7ec86d5ba0b3428cccd1ed88b",
+    "title": "First Class Fest",
+    "seo": "First Class Fest — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/3SSYJNQXaN8?si=H81i9GRfwbu6pq_Y",
+        "width": 560,
+        "height": 315,
+        "destination": "first-class-fest",
+        "resolved": "https://www.youtube.com/embed/3SSYJNQXaN8?si=H81i9GRfwbu6pq_Y",
+        "poster": "/media/first-class-fest.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "clients"
+    ],
+    "children": [],
+    "dest": "first-class-fest",
+    "textHash": "a7326fa7b95f006d26bc8dd20ec769b5af92bffc8f6cf2a92b296689db2e6e2b",
+    "canonical": "/work/first-class-fest",
+    "targets": [
+      "first-class-fest"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/retrospective-1",
+    "id": "E2397021156",
+    "hash": "3261fb3b25ccc5201a9df4e48cb30d7086394010fb1efa054b733ea5ef20003e",
+    "fingerprint": "05cf243435ffa33e5492a8b732db47d0f18e987e34a4f5ef00a9092209e8ba85",
+    "title": "Retrospective",
+    "seo": "Retrospective — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/Z4yuKsRue5Y?si=6YNc1OFUd-a2tzPn",
+        "width": 560,
+        "height": 315,
+        "destination": "retrospective",
+        "resolved": "https://www.youtube.com/embed/Z4yuKsRue5Y?si=6YNc1OFUd-a2tzPn",
+        "poster": "/media/retrospective.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "retrospective",
+    "textHash": "501a6b6d5663426f90bea03f275dd4282a0b68d8f77f7db591b1ceecf576c4b1",
+    "canonical": "/work/retrospective",
+    "targets": [
+      "retrospective"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/retrospective",
+    "id": "F0201654644",
+    "hash": "0049c4d9c4cb3c21dd05e27029b4c6749a22270567c75551949844fbafdd6c22",
+    "fingerprint": "b79cc020a21635c29b106e7c03aca4c120a61c8f4ff81460f99e609b50471c42",
+    "title": "Retrospective",
+    "seo": "Retrospective — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/S2926021156798992488316969445570/Final.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "retrospective-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/S2926021156798992488316969445570/Final.mp4",
+        "poster": "/media/retrospective.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "retrospective-cargo",
+    "textHash": "501a6b6d5663426f90bea03f275dd4282a0b68d8f77f7db591b1ceecf576c4b1",
+    "canonical": "/work/retrospective-cargo",
+    "targets": [
+      "retrospective-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-gift-of-fire-1",
+    "id": "H0321517571",
+    "hash": "5bb07a403b175f4b2e0321ebaf27dba247705e35cbd4f79f3e6e81474f55f501",
+    "fingerprint": "a19cbc213fcf019feb3928acbc37a51f816e3714190a5f8a5c6d0e35d1754998",
+    "title": "The Gift of Fire",
+    "seo": "The Gift of Fire — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/XELduVFuoCI?si=x3S8b-QFAK7L2rDJ",
+        "width": 560,
+        "height": 315,
+        "destination": "the-gift-of-fire",
+        "resolved": "https://www.youtube.com/embed/XELduVFuoCI?si=x3S8b-QFAK7L2rDJ",
+        "poster": "/media/the-gift-of-fire.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "the-gift-of-fire",
+    "textHash": "9346d1d4b79d3803a24437eed128f880a5dc4e7f6ff5931b499167b59c2c69cc",
+    "canonical": "/work/the-gift-of-fire",
+    "targets": [
+      "the-gift-of-fire"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-gift-of-fire",
+    "id": "O3173163941",
+    "hash": "568d19e94013bacc47edc7dff3a6b364437bcf2e62ec04de7d5368aa15f5f627",
+    "fingerprint": "94ad7ec52a8dbe6c5df69e0d1918a3fa6a651db3db5171e963423181a7cb8052",
+    "title": "The Gift of Fire",
+    "seo": "The Gift of Fire — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/U2926028458647486161063623813314/Final123.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "the-gift-of-fire-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/U2926028458647486161063623813314/Final123.mp4",
+        "poster": "/media/the-gift-of-fire.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "the-gift-of-fire-cargo",
+    "textHash": "9346d1d4b79d3803a24437eed128f880a5dc4e7f6ff5931b499167b59c2c69cc",
+    "canonical": "/work/the-gift-of-fire-cargo",
+    "targets": [
+      "the-gift-of-fire-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-divine-punishment-1",
+    "id": "L3445241113",
+    "hash": "5a45331db9d81093a3c068a91a2f77251cea9a8d50e7058815e78abfafc6deb6",
+    "fingerprint": "85ca764f47962b733c2b2b598f9b03640bcbd119afad48c7b73b2b1034e59fc3",
+    "title": "The Divine Punishment",
+    "seo": "The Divine Punishment — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/fNb1eDsuGVI?si=Fgj33Hi2ABPC9qNx",
+        "width": 560,
+        "height": 315,
+        "destination": "the-divine-punishment",
+        "resolved": "https://www.youtube.com/embed/fNb1eDsuGVI?si=Fgj33Hi2ABPC9qNx",
+        "poster": "/media/the-divine-punishment.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "the-divine-punishment",
+    "textHash": "9b99e0797398cfbefb1b4c7ab2afa00df0249db969e94b86182f9e522465af47",
+    "canonical": "/work/the-divine-punishment",
+    "targets": [
+      "the-divine-punishment"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-divine-punishment",
+    "id": "L3963334852",
+    "hash": "c0d22e2f85e28c1743be4023f4046d723301a87468f814afab63d576e18b2071",
+    "fingerprint": "de0c772ba6929588cbe94504c4cec456c529f0075b4ff3703c96c4fc146233bd",
+    "title": "The Divine Punishment",
+    "seo": "The Divine Punishment — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/Y2926029798877230092357386922178/Finalfinal.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "the-divine-punishment-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/Y2926029798877230092357386922178/Finalfinal.mp4",
+        "poster": "/media/the-divine-punishment.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "the-divine-punishment-cargo",
+    "textHash": "9b99e0797398cfbefb1b4c7ab2afa00df0249db969e94b86182f9e522465af47",
+    "canonical": "/work/the-divine-punishment-cargo",
+    "targets": [
+      "the-divine-punishment-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/pandora’s-box-1",
+    "id": "S0445274257",
+    "hash": "5f6ab1cdc00ddce8987d237a2668b2d20ef43411900b9ce2d46c651d8e5547f1",
+    "fingerprint": "00d4a48f83ccfd7eca5e194103f02aed28c9084c0588210a47c111cb70e81409",
+    "title": "Pandora’s Box",
+    "seo": "Pandora’s Box — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/uWrRDUCNkSw?si=8UdOwFFRGIUqJrCh",
+        "width": 560,
+        "height": 315,
+        "destination": "pandoras-box",
+        "resolved": "https://www.youtube.com/embed/uWrRDUCNkSw?si=8UdOwFFRGIUqJrCh",
+        "poster": "/media/pandoras-box.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "pandoras-box",
+    "textHash": "8ad6aa9321e9203941c7ff62d1cfe3a81ebdaf2e28afc0848875ecae8894d2c0",
+    "canonical": "/work/pandoras-box",
+    "targets": [
+      "pandoras-box"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/pandora’s-box",
+    "id": "Z0066028049",
+    "hash": "92f74b60779e6625b80c92b794050d05a51e606fecd5149ecedcecc03e24327b",
+    "fingerprint": "359cde2d4759d62f69b9b6c48d679b83d4e65f4a3c288ac2069b1b53f61f6030",
+    "title": "Pandora’s Box",
+    "seo": "Pandora’s Box — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/S2926033524086515313559078463682/Finalfinal.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "pandoras-box-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/S2926033524086515313559078463682/Finalfinal.mp4",
+        "poster": "/media/pandoras-box.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "pandoras-box-cargo",
+    "textHash": "8ad6aa9321e9203941c7ff62d1cfe3a81ebdaf2e28afc0848875ecae8894d2c0",
+    "canonical": "/work/pandoras-box-cargo",
+    "targets": [
+      "pandoras-box-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-release-of-evil-1",
+    "id": "N0353557298",
+    "hash": "d76f1199a9d8ad49d122a9c457635be0ff8823cdfa6b4e627e3864ba6dd1309f",
+    "fingerprint": "fa98af4fef703ee379e4f265a26549eaf93c86ea6cd3ad146e49c812af72d03b",
+    "title": "The Release of Evil",
+    "seo": "The Release of Evil — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/HjUpJubyGnQ?si=QCr8sfOMBTT_MDPk",
+        "width": 560,
+        "height": 315,
+        "destination": "the-release-of-evil",
+        "resolved": "https://www.youtube.com/embed/HjUpJubyGnQ?si=QCr8sfOMBTT_MDPk",
+        "poster": "/media/the-release-of-evil.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "the-release-of-evil",
+    "textHash": "c546bc789d3a0a7f6ff14e8920eb7635370ae85517b038f445338bfeaa077178",
+    "canonical": "/work/the-release-of-evil",
+    "targets": [
+      "the-release-of-evil"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-release-of-evil",
+    "id": "N3651271573",
+    "hash": "1248115eeeb3966b087aa785addbc71da8261838a64383debac592d2e2f9091d",
+    "fingerprint": "d6b242d0ddc98790ae1ead98b51869102b472ef63715ac1ac607e2efa4454508",
+    "title": "The Release of Evil",
+    "seo": "The Release of Evil — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/X2926037670232053552739028330690/Final10-05.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "the-release-of-evil-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/X2926037670232053552739028330690/Final10-05.mp4",
+        "poster": "/media/the-release-of-evil.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "the-release-of-evil-cargo",
+    "textHash": "c546bc789d3a0a7f6ff14e8920eb7635370ae85517b038f445338bfeaa077178",
+    "canonical": "/work/the-release-of-evil-cargo",
+    "targets": [
+      "the-release-of-evil-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-allegory-of-the-cave-1",
+    "id": "Q1181984878",
+    "hash": "dc37536908d4dd45cf80134bbd5c8156927beea763a35873545db3ff1417dd2c",
+    "fingerprint": "e7e0b5c73d1bbadf4b7b259084ca2df42df69f39dd39eb5a5695e4844e2384f2",
+    "title": "The Allegory of the Cave",
+    "seo": "The Allegory of the Cave — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/_b3knbD17o0?si=J3d3Pr5wJex1DF31",
+        "width": 560,
+        "height": 315,
+        "destination": "the-allegory-of-the-cave",
+        "resolved": "https://www.youtube.com/embed/_b3knbD17o0?si=J3d3Pr5wJex1DF31",
+        "poster": "/media/the-allegory-of-the-cave.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "the-allegory-of-the-cave",
+    "textHash": "c3647313461cee6bc4624a57f8059723509ae3520c4105c346ec493fb4fec4e2",
+    "canonical": "/work/the-allegory-of-the-cave",
+    "targets": [
+      "the-allegory-of-the-cave"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-allegory-of-the-cave",
+    "id": "B1704928328",
+    "hash": "089b737749be2170bf75a5d6593e5c86a45c7f6f0001eb6ccfe1e44fc50d648c",
+    "fingerprint": "ac6e7a37a4fcd328ed2f830c03c8e8c611727971e3d7deca38f515fd52052a3a",
+    "title": "The Allegory of the Cave",
+    "seo": "The Allegory of the Cave — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/K2926039335087599693173480777922/final1-50.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "the-allegory-of-the-cave-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/K2926039335087599693173480777922/final1-50.mp4",
+        "poster": "/media/the-allegory-of-the-cave.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "the-allegory-of-the-cave-cargo",
+    "textHash": "c3647313461cee6bc4624a57f8059723509ae3520c4105c346ec493fb4fec4e2",
+    "canonical": "/work/the-allegory-of-the-cave-cargo",
+    "targets": [
+      "the-allegory-of-the-cave-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/as-above,-so-below",
+    "id": "V0326248488",
+    "hash": "6957fe2f56aad73b004a5d6186752a485cfe17a7ff012a04d1dfa8ec3cc6b524",
+    "fingerprint": "00e342396d23e5ceb57ef7b5f982dd3ba9609b8c4b3d0d6bf2f24622e4f099b5",
+    "title": "As Above, So Below",
+    "seo": "As Above, So Below — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/UckkixGHsXo?si=c6jdDkzng8DogJcz",
+        "width": 560,
+        "height": 315,
+        "destination": "as-above-so-below",
+        "resolved": "https://www.youtube.com/embed/UckkixGHsXo?si=c6jdDkzng8DogJcz",
+        "poster": "/media/as-above-so-below.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "as-above-so-below",
+    "textHash": "5ea163ae1cb166b4850434906711db882a87ea1fb7029994b2cbbe3273084f68",
+    "canonical": "/work/as-above-so-below",
+    "targets": [
+      "as-above-so-below"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/as-above,-so-below-(good-evil)",
+    "id": "Y1759441746",
+    "hash": "bd253315762b6c8ec27cdfea78e30c4d5b28ee6df7f338fe314aafc11cae7976",
+    "fingerprint": "2d7a6fa07117667ab65d01e38ce89a698f45d1cd190df2e4669b120236b7b2cf",
+    "title": "As above, so below (Good & Evil)",
+    "seo": "As above, so below (Good & Evil) — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://freight.cargo.site/original/i/I2926041752976132410579249293506/final.mp4",
+        "width": 3840,
+        "height": 2160,
+        "destination": "as-above-so-below-cargo",
+        "resolved": "https://freight.cargo.site/t/original/i/I2926041752976132410579249293506/final.mp4",
+        "poster": "/media/as-above-so-below.jpg"
+      }
+    ],
+    "images": [],
+    "links": [],
+    "children": [],
+    "dest": "as-above-so-below-cargo",
+    "textHash": "5ea163ae1cb166b4850434906711db882a87ea1fb7029994b2cbbe3273084f68",
+    "canonical": "/work/as-above-so-below-cargo",
+    "targets": [
+      "as-above-so-below-cargo"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-last-real-rockstar",
+    "id": "Z0745127161",
+    "hash": "0f68bdc2ded404212884a02c0b0cf9894911fc0ee17f3cefa43923b0a8d383d0",
+    "fingerprint": "7bd51ef0b12bb3b46a0c7e53508ba6009544aa4c4297657ff829b2c05028bcca",
+    "title": "The Last Real Rockstar",
+    "seo": "The Last Real Rockstar — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [
+      {
+        "src": "https://www.youtube.com/embed/4o26m1Wr22M?si=odl1deiS42lojZZX",
+        "width": 560,
+        "height": 315,
+        "destination": "the-last-real-rockstar",
+        "resolved": "https://www.youtube.com/embed/4o26m1Wr22M?si=odl1deiS42lojZZX",
+        "poster": "/media/the-last-real-rockstar.jpg"
+      }
+    ],
+    "images": [],
+    "links": [
+      "rollout"
+    ],
+    "children": [],
+    "dest": "the-last-real-rockstar",
+    "textHash": "16b2f1c502e7b106f9361aeaeb5fa5b0b7c61925247249790ffa376c915c09ad",
+    "canonical": "/work/the-last-real-rockstar",
+    "targets": [
+      "the-last-real-rockstar"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/other-side-of-embarrassment",
+    "id": "E1887850906",
+    "hash": "18e34937800032005f18631dec51c60883489f350cf472b374ba61bd47f1cbf5",
+    "fingerprint": "7ae52f455eb548cf91fc7e9f02969508b64b299d69a58c1990ac8bdb848aa2c1",
+    "title": "Other side of Embarrassment",
+    "seo": "Other side of Embarrassment — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture"
+    ],
+    "children": [],
+    "dest": "other-side-of-embarrassment",
+    "textHash": "b7de35c390b8817b5d4fb5afe6bdba2c311c8bb2b90cdf6973585e5a470167c4",
+    "canonical": "/work/other-side-of-embarrassment",
+    "targets": [
+      "other-side-of-embarrassment"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-want-to-be-wanted",
+    "id": "O2156560133",
+    "hash": "6b67d8d0827151612b015313cda414087ea7d2f4f43f5d9235512f2db4fd2a6b",
+    "fingerprint": "5542f949a3c3c4566b23b1c782d531fd553817e751525faaf65d6ab0baee031a",
+    "title": "The Want to Be Wanted",
+    "seo": "The Want to Be Wanted — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture"
+    ],
+    "children": [],
+    "dest": "the-want-to-be-wanted",
+    "textHash": "c6f20e6b94659cfdd616783d4462ebd01ac6e2d9f71a45da1a7eff3040078f7e",
+    "canonical": "/work/the-want-to-be-wanted",
+    "targets": [
+      "the-want-to-be-wanted"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/copy-paste-consume",
+    "id": "Y0739565752",
+    "hash": "536539eac15aade8bd633283ab1f0a1776db957cf06dfddc67809bc4b4f847fe",
+    "fingerprint": "db9447a2e8c4347a519d295ce43f5a4c7af718884cf0d1b7fa7ec5213bf16956",
+    "title": "Copy Paste Consume",
+    "seo": "Copy Paste Consume — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture"
+    ],
+    "children": [],
+    "dest": "copy-paste-consume",
+    "textHash": "b2c77d39bbbebe2b8bfaedcefee0e51fca581f62fdd00087cc6047800167ce39",
+    "canonical": "/work/copy-paste-consume",
+    "targets": [
+      "copy-paste-consume"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/burger-music-stifles",
+    "id": "J2911508662",
+    "hash": "a3c7205290b1b4e134c7da97a44040c9290f06334b7fbba21b0b055489364583",
+    "fingerprint": "c50125b14c98f836b43cbcc7ff54487c8134105942b836f7b64e86c88b414b14",
+    "title": "Burger Music Stifles",
+    "seo": "Burger Music Stifles — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture"
+    ],
+    "children": [],
+    "dest": "burger-music-stifles",
+    "textHash": "05f69ecb484c886a5e9559921b9418dfea29417288d830e6c6a585a160f13a24",
+    "canonical": "/work/burger-music-stifles",
+    "targets": [
+      "burger-music-stifles"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-over-optimization-of-everything",
+    "id": "M0062290094",
+    "hash": "35efc9bfffe20da353f32ebe59702cbcd5dea5342180609020911e6187dda5f4",
+    "fingerprint": "a6725215478416d75f2b8a08064bcbb2aa131c9d704f8962cb8bc482e482faa9",
+    "title": "The Over-Optimization of Everything",
+    "seo": "The Over-Optimization of Everything — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture"
+    ],
+    "children": [],
+    "dest": "the-over-optimization-of-everything",
+    "textHash": "6d9414dad4df193d90458038ca6e2c5cab39a85d418871bbe41e913e4a96fe1e",
+    "canonical": "/work/the-over-optimization-of-everything",
+    "targets": [
+      "the-over-optimization-of-everything"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/the-future-of-art-metaphysics",
+    "id": "C3855810963",
+    "hash": "9db2eaf77557a32f5a3b9c2473d8afc717d9e932f0a1a23de2a0fbcc3e97b3ef",
+    "fingerprint": "c869c7138c4080a6060b1638493cd0a272ee3eba7ea230607c9df39b3ad4fe43",
+    "title": "The Future of Art: Metaphysics",
+    "seo": "The Future of Art: Metaphysics — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture",
+      "https://substack.com/@crackshotdude007"
+    ],
+    "children": [],
+    "dest": "the-future-of-art-metaphysics",
+    "textHash": "5c1384dc144f393d595cb3634540ac002584d3ea9dbb320367d84cf31f659c4a",
+    "canonical": "/work/the-future-of-art-metaphysics",
+    "targets": [
+      "the-future-of-art-metaphysics"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/monoculture-exists,-and-always-will",
+    "id": "K1955940926",
+    "hash": "dc819ab596b775afca145d4936ac9c943ef890b54c28d9a15c6a199ce1679cbc",
+    "fingerprint": "62d07467da57f3cc02d921e160495901bec177d5a1c68fe4c9945e269fcfe547",
+    "title": "Monoculture Exists, and Always Will",
+    "seo": "Monoculture Exists, and Always Will — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [],
+    "links": [
+      "scripture",
+      "https://substack.com/@crackshotdude007"
+    ],
+    "children": [],
+    "dest": "monoculture-exists-and-always-will",
+    "textHash": "dc5b8c4f7b54e4dc19d308d7582085456cac3f9538692a5122e347be4ada34df",
+    "canonical": "/work/monoculture-exists-and-always-will",
+    "targets": [
+      "monoculture-exists-and-always-will"
+    ],
+    "review": "Mapped · owner review pending"
+  },
+  {
+    "path": "/bio",
+    "id": "P3443568844",
+    "hash": "b8368cc6aff6f83afa58c3215322e0b963112b011ff3962899913f0c8202ebcd",
+    "fingerprint": "b3724cb965a2c21934e8249bf93511fa8a802a797782a2a7a308f4998487d2af",
+    "title": "Bio",
+    "seo": "Bio — Aidan Wedge",
+    "description": "cargo.site",
+    "media": [],
+    "images": [
+      {
+        "name": "IMG_1815.JPG",
+        "hash": "D3086743808369154109444261963970",
+        "width": 3024,
+        "height": 3024,
+        "mime": "image/jpeg",
+        "src": "https://freight.cargo.site/t/original/i/D3086743808369154109444261963970/IMG_1815.JPG",
+        "destination": "/media/aidan-wedge.jpg"
+      }
+    ],
+    "links": [],
+    "children": [],
+    "dest": "bio",
+    "textHash": "bfdfeba769f022de2288c00bd39141f0ae76ffd65c77b4b724f08975249e1edf",
+    "canonical": "/bio",
+    "targets": [
+      "bio"
+    ],
+    "review": "Mapped · owner review pending"
+  }
+]

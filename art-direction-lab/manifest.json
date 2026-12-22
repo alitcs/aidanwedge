@@ -1,0 +1,1446 @@
+[
+  {
+    "filename": "Annotated terrain scan.jpg",
+    "id": "annotated-terrain-scan-jpg-f7a83f",
+    "size": [
+      1440,
+      1920
+    ],
+    "digest": "54048e0779574f99a607ff6d07e067da18f373182a4a0a592c884e31159d0d74",
+    "observation": "A mineral wave curls from flour into cut rock. Amber notes puncture the void and parallel falls turn sideways. Keep the summit and let the observer unpick the lower strata.",
+    "a": {
+      "concept": "Open a fault by hand and suspend the sediment in a measured cross section.",
+      "implementation": "implemented",
+      "version": "f6634bd6f7c695cbeab92282c0063d04375c0cc51f57d5653e97a8061cf7f097",
+      "browser": {
+        "version": "f6634bd6f7c695cbeab92282c0063d04375c0cc51f57d5653e97a8061cf7f097",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/annotated-terrain-scan-jpg-f7a83f/a0-rest.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/a0-play.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/a0-echo.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/a1-rest.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/a1-play.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/a1-echo.jpg"
+        ]
+      },
+      "critique": "The wide shot repeated the margin readings and too many black gaps tore the peak. Extended only a clean strip and narrowed the shear. The print now continues into drawn contours.",
+      "next": "Tune dust density on a projector.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/annotated-terrain-scan-jpg-f7a83f-a.webp"
+    },
+    "b": {
+      "concept": "Turn an ammonite inside out and see a live copper nerve running through its porcelain chambers.",
+      "implementation": "implemented",
+      "version": "f166033ee5151f5f1e5ab13a36d1fa294655b61a9102921c3fd323f7808f7319",
+      "browser": {
+        "version": "f166033ee5151f5f1e5ab13a36d1fa294655b61a9102921c3fd323f7808f7319",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/annotated-terrain-scan-jpg-f7a83f/b0-rest.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/b0-play.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/b0-echo.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/b1-rest.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/b1-play.jpg",
+          "review/annotated-terrain-scan-jpg-f7a83f/b1-echo.jpg"
+        ]
+      },
+      "critique": "The mouth ran out of frame during the turn. Changed the initial tilt, wound the outer coil in and gave the smaller chambers more light.",
+      "next": "Compare the fine ribs on a low contrast display.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/annotated-terrain-scan-jpg-f7a83f-b.webp"
+    },
+    "aIdea": "Open a fault by hand and suspend the sediment in a measured cross section.",
+    "bIdea": "Turn an ammonite inside out and see a live copper nerve running through its porcelain chambers."
+  },
+  {
+    "filename": "Branching blue light.jpg",
+    "id": "branching-blue-light-jpg-465928",
+    "size": [
+      466,
+      700
+    ],
+    "digest": "46e7ad872561b11d0f948826d5a88813786a655ba2c526c34bd768ac1759a52e",
+    "observation": "The branching white cut divides velvet ice into dark and light wedges. A hairline at the bottom forks twice. Keep the branch points legible while the wedges slip.",
+    "a": {
+      "concept": "Pull a frozen fracture open until the dark between the pieces makes new ice.",
+      "implementation": "implemented",
+      "version": "7f522405e7fbecf4f95d2a00fc228285ff5d93c74c470ebcfd1cd36b27ff43f4",
+      "browser": {
+        "version": "7f522405e7fbecf4f95d2a00fc228285ff5d93c74c470ebcfd1cd36b27ff43f4",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/branching-blue-light-jpg-465928/a0-rest.jpg",
+          "review/branching-blue-light-jpg-465928/a0-play.jpg",
+          "review/branching-blue-light-jpg-465928/a0-echo.jpg",
+          "review/branching-blue-light-jpg-465928/a1-rest.jpg",
+          "review/branching-blue-light-jpg-465928/a1-play.jpg",
+          "review/branching-blue-light-jpg-465928/a1-echo.jpg"
+        ]
+      },
+      "critique": "Smooth scissor edges felt too manufactured. Added chipped lips and directed the opening away from the fork.",
+      "next": "Try longer drags with a stylus.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/branching-blue-light-jpg-465928-a.webp"
+    },
+    "b": {
+      "concept": "Grow an electric herbarium from a single touch and bend hundreds of capillaries toward the light.",
+      "implementation": "implemented",
+      "version": "2551f8687e03b66143e5ef4bf1d5bb01c82c2fcf3e3c8552283086c1b2a7c5cc",
+      "browser": {
+        "version": "2551f8687e03b66143e5ef4bf1d5bb01c82c2fcf3e3c8552283086c1b2a7c5cc",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/branching-blue-light-jpg-465928/b0-rest.jpg",
+          "review/branching-blue-light-jpg-465928/b0-play.jpg",
+          "review/branching-blue-light-jpg-465928/b0-echo.jpg",
+          "review/branching-blue-light-jpg-465928/b1-rest.jpg",
+          "review/branching-blue-light-jpg-465928/b1-play.jpg",
+          "review/branching-blue-light-jpg-465928/b1-echo.jpg"
+        ]
+      },
+      "critique": "The fine tips disappeared against the blue. Added crystals only where a branch finishes growing.",
+      "next": "Measure branch legibility on an older phone.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/branching-blue-light-jpg-465928-b.webp"
+    },
+    "aIdea": "Pull a frozen fracture open until the dark between the pieces makes new ice.",
+    "bIdea": "Grow an electric herbarium from a single touch and bend hundreds of capillaries toward the light."
+  },
+  {
+    "filename": "Circadian Rhythm landscape collage.jpg",
+    "id": "circadian-rhythm-landscape-collage-jpg-12d92e",
+    "size": [
+      736,
+      920
+    ],
+    "digest": "55098be64f48dc0eed17efbbc0e194e99310e71c459ddb67f155221cd9e781ef",
+    "observation": "Enter through the dashed sky globe. The shaded bar interrupts a halftone field, then a single tiny walker anchors the paper path. The walker stays fixed while the sun moves.",
+    "a": {
+      "concept": "Borrow the wire sun from its printed orbit and slide night across the temple without moving the walker.",
+      "implementation": "implemented",
+      "version": "3e2536be408f34a41d12d01fdf1a1aaf04da4c3279fc2e8e07f1d1ec909597c0",
+      "browser": {
+        "version": "3e2536be408f34a41d12d01fdf1a1aaf04da4c3279fc2e8e07f1d1ec909597c0",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a0-rest.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a0-play.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a0-echo.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a1-rest.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a1-play.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/a1-echo.jpg"
+        ]
+      },
+      "critique": "The walker disappeared under the lower edge. Pulled back to preserve the entire print and subdued the extended right margin. Recomposed the extended halftone horizon and lifted the path clear of the controls.",
+      "next": "Compare noon and dusk with the original print in daylight.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/circadian-rhythm-landscape-collage-jpg-12d92e-a.webp"
+    },
+    "b": {
+      "concept": "Fold a vermilion day into a night of indigo waves by walking a paper archipelago through its own reflection.",
+      "implementation": "implemented",
+      "version": "720b08b6ddf2ad46b3b76ffcdebb2c1413d121fc0aaa8c8037cac541bb059d4d",
+      "browser": {
+        "version": "720b08b6ddf2ad46b3b76ffcdebb2c1413d121fc0aaa8c8037cac541bb059d4d",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b0-rest.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b0-play.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b0-echo.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b1-rest.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b1-play.jpg",
+          "review/circadian-rhythm-landscape-collage-jpg-12d92e/b1-echo.jpg"
+        ]
+      },
+      "critique": "The small gate receded too far, particularly on a phone. Broadened its resting stance and isolated the lake into a separate reflection buffer.",
+      "next": "Try a softer paper texture on an OLED display.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/circadian-rhythm-landscape-collage-jpg-12d92e-b.webp"
+    },
+    "aIdea": "Borrow the wire sun from its printed orbit and slide night across the temple without moving the walker.",
+    "bIdea": "Fold a vermilion day into a night of indigo waves by walking a paper archipelago through its own reflection."
+  },
+  {
+    "filename": "Contrail toward the moon.jpg",
+    "id": "contrail-toward-the-moon-jpg-58bfe4",
+    "size": [
+      667,
+      1000
+    ],
+    "digest": "7b77f04118de2641af24d060adaf49b5f2dc38dfb4e744da79fca57204588437",
+    "observation": "A narrow gap separates plane and wake. Both run toward a moon already dissolving into flat teal. Keep the sky empty and tug the gap.",
+    "a": {
+      "concept": "Pluck the two vapor threads and watch their vibration cross the empty air into the moon.",
+      "implementation": "implemented",
+      "version": "9df60517fb86f7d5a315684e72acf10599c1c703c24aa8581c77fb7d7f7aa222",
+      "browser": {
+        "version": "9df60517fb86f7d5a315684e72acf10599c1c703c24aa8581c77fb7d7f7aa222",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/contrail-toward-the-moon-jpg-58bfe4/a0-rest.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/a0-play.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/a0-echo.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/a1-rest.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/a1-play.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/a1-echo.jpg"
+        ]
+      },
+      "critique": "The missing left bleed broke the expanse and the enlarged moon brushed the edge. Repaired the edge extension and left more air.",
+      "next": "Test repeated taps in time with the returning wave.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/contrail-toward-the-moon-jpg-58bfe4-a.webp"
+    },
+    "b": {
+      "concept": "Steer a pair of red paper kites that can exchange their tails on a gust.",
+      "implementation": "implemented",
+      "version": "8f3ae93738136f643f404813ec3640ade3180d7ca35bf86dfa9d9f9080f2a299",
+      "browser": {
+        "version": "8f3ae93738136f643f404813ec3640ade3180d7ca35bf86dfa9d9f9080f2a299",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/contrail-toward-the-moon-jpg-58bfe4/b0-rest.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/b0-play.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/b0-echo.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/b1-rest.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/b1-play.jpg",
+          "review/contrail-toward-the-moon-jpg-58bfe4/b1-echo.jpg"
+        ]
+      },
+      "critique": "The tails bundled at the lower edge. Shortened their resting curves.",
+      "next": "Watch how a child discovers the colour exchange.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/contrail-toward-the-moon-jpg-58bfe4-b.webp"
+    },
+    "aIdea": "Pluck the two vapor threads and watch their vibration cross the empty air into the moon.",
+    "bIdea": "Steer a pair of red paper kites that can exchange their tails on a gust."
+  },
+  {
+    "filename": "Crescent moon over pink clouds.jpg",
+    "id": "crescent-moon-over-pink-clouds-jpg-0baa1b",
+    "size": [
+      736,
+      1308
+    ],
+    "digest": "b9199cf478447934a7010957fc1d51f85fa5e03f8335c988798a839995a3bb9b",
+    "observation": "A fingernail crescent holds against dusk. A nearly lost pair of straight lines separates salmon clouds. Keep that crescent nailed to the sky and open the mist.",
+    "a": {
+      "concept": "Draw the two cloud banks apart and pour a second crescent out of the vapor trail.",
+      "implementation": "implemented",
+      "version": "75dd799f343d0954af92091bf5409a306ec12f23838aec16ed39c1af1789aa83",
+      "browser": {
+        "version": "75dd799f343d0954af92091bf5409a306ec12f23838aec16ed39c1af1789aa83",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a0-rest.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a0-play.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a0-echo.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a1-rest.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a1-play.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/a1-echo.jpg"
+        ]
+      },
+      "critique": "A black margin and stretched streaks flattened the cloud. Widened the sampling area and softened the parting. Replaced the streaked wings of the image with reflected cloud material.",
+      "next": "Try the parting gesture on an ultrawide monitor.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/crescent-moon-over-pink-clouds-jpg-0baa1b-a.webp"
+    },
+    "b": {
+      "concept": "Conduct a twilight ballet in which two silk fins braid a single pearl into a falling veil.",
+      "implementation": "implemented",
+      "version": "f664576a2761ee9937139818431119a577f57df514d2deffee68cb457bb00490",
+      "browser": {
+        "version": "f664576a2761ee9937139818431119a577f57df514d2deffee68cb457bb00490",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b0-rest.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b0-play.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b0-echo.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b1-rest.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b1-play.jpg",
+          "review/crescent-moon-over-pink-clouds-jpg-0baa1b/b1-echo.jpg"
+        ]
+      },
+      "critique": "Silk ran beyond the corners too early. Tightened its reach and added midrib threads.",
+      "next": "Compare a slower pearl orbit with the current one.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/crescent-moon-over-pink-clouds-jpg-0baa1b-b.webp"
+    },
+    "aIdea": "Draw the two cloud banks apart and pour a second crescent out of the vapor trail.",
+    "bIdea": "Conduct a twilight ballet in which two silk fins braid a single pearl into a falling veil."
+  },
+  {
+    "filename": "Flora Machina eye and flower collage.jpg",
+    "id": "flora-machina-eye-and-flower-collage-jpg-ee6ba8",
+    "size": [
+      736,
+      920
+    ],
+    "digest": "de470852f22339b1f4455ab2d83cb51d7a1b39378dc751d7af364f7ab71fba5d",
+    "observation": "The pale window in the eye belongs to another garden. A dusty lotus above, broken red captions and a dial at the edge make the gaze feel electronic. Preserve the glass and move the reflection.",
+    "a": {
+      "concept": "Trade places with a flower through the catchlight of a blinking eye.",
+      "implementation": "implemented",
+      "version": "4e1052f84162affd8dd63e6177f531fdca2a685d2c703b555080f153c71b9c34",
+      "browser": {
+        "version": "4e1052f84162affd8dd63e6177f531fdca2a685d2c703b555080f153c71b9c34",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a0-rest.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a0-play.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a0-echo.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a1-rest.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a1-play.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/a1-echo.jpg"
+        ]
+      },
+      "critique": "The exchange overran the lid and the petals smudged above the monitor. Tucked the pupil in and added a dark falloff to the glass.",
+      "next": "Test blink timing with someone seeing the work for the first time.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/flora-machina-eye-and-flower-collage-jpg-ee6ba8-a.webp"
+    },
+    "b": {
+      "concept": "Unfasten the wings of a lacquer moth and find four smaller eyes watching from its scales.",
+      "implementation": "implemented",
+      "version": "07519682ee3241577a3a3e4ee93d328f9207a31955b83a6ab75d62ac5243178b",
+      "browser": {
+        "version": "07519682ee3241577a3a3e4ee93d328f9207a31955b83a6ab75d62ac5243178b",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b0-rest.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b0-play.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b0-echo.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b1-rest.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b1-play.jpg",
+          "review/flora-machina-eye-and-flower-collage-jpg-ee6ba8/b1-echo.jpg"
+        ]
+      },
+      "critique": "Wing tips touched the bezel and each other. Lifted the thorax and decreased the hinge angle.",
+      "next": "Compare the lower wings under a full hand drag on a tablet.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/flora-machina-eye-and-flower-collage-jpg-ee6ba8-b.webp"
+    },
+    "aIdea": "Trade places with a flower through the catchlight of a blinking eye.",
+    "bIdea": "Unfasten the wings of a lacquer moth and find four smaller eyes watching from its scales."
+  },
+  {
+    "filename": "Holographic projection sequence.jpg",
+    "id": "holographic-projection-sequence-jpg-ad0c6c",
+    "size": [
+      1920,
+      3267
+    ],
+    "digest": "a9b93f95980a05a4bef9de35c44867b244a794624539d7b00627cbc09d4070b0",
+    "observation": "Three stacked exposures move from vertebrae to a hovering diamond. The upper scale hides an A to D index. Keep the rules fixed and let the projector cross them.",
+    "a": {
+      "concept": "Slip a hologram between three exposures and let its coordinates rise out of the page.",
+      "implementation": "implemented",
+      "version": "509ca4676a9722ea3d17e972b2c48113a9fda0409ba27cc6dfe4f40301161250",
+      "browser": {
+        "version": "509ca4676a9722ea3d17e972b2c48113a9fda0409ba27cc6dfe4f40301161250",
+        "stamp": "2026-12-22T18:49:15.720Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/holographic-projection-sequence-jpg-ad0c6c/a0-rest.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/a0-play.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/a0-echo.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/a1-rest.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/a1-play.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/a1-echo.jpg"
+        ]
+      },
+      "critique": "The three panels floated between dead bands. Let each exposure reach its bounds and sent the emitter through a wider vertical range. The ten-second comparison showed too little movement, so the selected panel now expands into a diamond projector.",
+      "next": "Observe where the eye goes as a panel expands.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/holographic-projection-sequence-jpg-ad0c6c-a.webp"
+    },
+    "b": {
+      "concept": "Raise a transparent ocean overhead and coax a faceted ray out of the sounding lines.",
+      "implementation": "implemented",
+      "version": "2df34fc28cbc3139e1925d60b68b84e05e07ea85f588dcf305343418e14654c9",
+      "browser": {
+        "version": "2df34fc28cbc3139e1925d60b68b84e05e07ea85f588dcf305343418e14654c9",
+        "stamp": "2026-12-22T18:49:15.720Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/holographic-projection-sequence-jpg-ad0c6c/b0-rest.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/b0-play.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/b0-echo.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/b1-rest.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/b1-play.jpg",
+          "review/holographic-projection-sequence-jpg-ad0c6c/b1-echo.jpg"
+        ]
+      },
+      "critique": "The tips swung beyond the screen. Contained the stroke of the fins and shortened the tail.",
+      "next": "Test the wing rhythm at 120 Hz.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/holographic-projection-sequence-jpg-ad0c6c-b.webp"
+    },
+    "aIdea": "Slip a hologram between three exposures and let its coordinates rise out of the page.",
+    "bIdea": "Raise a transparent ocean overhead and coax a faceted ray out of the sounding lines."
+  },
+  {
+    "filename": "IMG_0563.jpeg",
+    "id": "img-0563-jpeg-7a8a47",
+    "size": [
+      1170,
+      1460
+    ],
+    "digest": "09f03f7c9fcc7f850d6845715fbe2ac1962d80d7a37130f080ebb0202ccf1e08",
+    "observation": "This second print makes the barcode teeth, the edge of the ink and the scored vertical bands especially sharp. Respect the typesetting and let each score become a hinge.",
+    "a": {
+      "concept": "Unfold the temple print into a paper instrument with a different depth behind every rib.",
+      "implementation": "implemented",
+      "version": "4c817c70df79568385747432a6f8878785b21743dc4bced51640a14455de87f8",
+      "browser": {
+        "version": "4c817c70df79568385747432a6f8878785b21743dc4bced51640a14455de87f8",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/img-0563-jpeg-7a8a47/a0-rest.jpg",
+          "review/img-0563-jpeg-7a8a47/a0-play.jpg",
+          "review/img-0563-jpeg-7a8a47/a0-echo.jpg",
+          "review/img-0563-jpeg-7a8a47/a1-rest.jpg",
+          "review/img-0563-jpeg-7a8a47/a1-play.jpg",
+          "review/img-0563-jpeg-7a8a47/a1-echo.jpg"
+        ]
+      },
+      "critique": "The folds chewed through the name at rest. Kept only a shallow crease until contact.",
+      "next": "Inspect dark paper folds on a projector.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/img-0563-jpeg-7a8a47-a.webp"
+    },
+    "b": {
+      "concept": "Play a nocturne by setting gigantic inked letters swinging independently in a brass piano.",
+      "implementation": "implemented",
+      "version": "0a88b321f40606dc341e639bbb5ab0e696566fc143c1086bcbf5ca578c397ef0",
+      "browser": {
+        "version": "0a88b321f40606dc341e639bbb5ab0e696566fc143c1086bcbf5ca578c397ef0",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/img-0563-jpeg-7a8a47/b0-rest.jpg",
+          "review/img-0563-jpeg-7a8a47/b0-play.jpg",
+          "review/img-0563-jpeg-7a8a47/b0-echo.jpg",
+          "review/img-0563-jpeg-7a8a47/b1-rest.jpg",
+          "review/img-0563-jpeg-7a8a47/b1-play.jpg",
+          "review/img-0563-jpeg-7a8a47/b1-echo.jpg"
+        ]
+      },
+      "critique": "Tall phone keys stretched the type too much. Limited the type bed relative to its width and damped hammer travel.",
+      "next": "Compare lateral swipes with a physical keyboard performance.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/img-0563-jpeg-7a8a47-b.webp"
+    },
+    "aIdea": "Unfold the temple print into a paper instrument with a different depth behind every rib.",
+    "bIdea": "Play a nocturne by setting gigantic inked letters swinging independently in a brass piano."
+  },
+  {
+    "filename": "Jet crossing the moon.jpg",
+    "id": "jet-crossing-the-moon-jpg-df3bb0",
+    "size": [
+      720,
+      1280
+    ],
+    "digest": "46376f41bb1220067618304b1d9a0370623bc907d5bf5c969783ea093fedba92",
+    "observation": "A jet occludes the disk exactly. Four narrow wakes share the angle of the wings above a nearly solid floor of clouds. Leave the clouds still and slide time along that axis.",
+    "a": {
+      "concept": "Fan a single transit into a sequence of photographic negatives over the same moon.",
+      "implementation": "implemented",
+      "version": "5f2e03c584f6e688e7854dce8541ed2e80d558c934a9b5735f81913d0891d2fb",
+      "browser": {
+        "version": "5f2e03c584f6e688e7854dce8541ed2e80d558c934a9b5735f81913d0891d2fb",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/jet-crossing-the-moon-jpg-df3bb0/a0-rest.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/a0-play.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/a0-echo.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/a1-rest.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/a1-play.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/a1-echo.jpg"
+        ]
+      },
+      "critique": "The negatives hid the jet before touch and the cloud floor almost vanished. Quieted the idle exposures and lowered the crop.",
+      "next": "Judge negative contrast at a distance.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/jet-crossing-the-moon-jpg-df3bb0-a.webp"
+    },
+    "b": {
+      "concept": "Teach a school of ink koi to swim through the ripples of a porcelain pool.",
+      "implementation": "implemented",
+      "version": "855fccfde01cb25ea152f73e455f69079abb3b0b5f7bd95aeccd63dacff00c7b",
+      "browser": {
+        "version": "855fccfde01cb25ea152f73e455f69079abb3b0b5f7bd95aeccd63dacff00c7b",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/jet-crossing-the-moon-jpg-df3bb0/b0-rest.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/b0-play.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/b0-echo.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/b1-rest.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/b1-play.jpg",
+          "review/jet-crossing-the-moon-jpg-df3bb0/b1-echo.jpg"
+        ]
+      },
+      "critique": "The school crowded into a rigid ring. Gave each fish a distinct turning radius as the water contracts.",
+      "next": "Test whether a very short tap reads as a splash.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/jet-crossing-the-moon-jpg-df3bb0-b.webp"
+    },
+    "aIdea": "Fan a single transit into a sequence of photographic negatives over the same moon.",
+    "bIdea": "Teach a school of ink koi to swim through the ripples of a porcelain pool."
+  },
+  {
+    "filename": "Layers of a forest diagram.jpg",
+    "id": "layers-of-a-forest-diagram-jpg-6b6f2a",
+    "size": [
+      749,
+      946
+    ],
+    "digest": "eda046a19cd3adce70bc662ba9d823063fffe1ce764ab29723026d96dd70f450",
+    "observation": "Horizontal panes disassemble a forest on white drafting stock. The tree species form a ruler at the top and one low bridge repeats. Keep the ruler fixed while the panes breathe.",
+    "a": {
+      "concept": "Slide the levels of a forest apart and propagate individual specimen trees between the floors.",
+      "implementation": "implemented",
+      "version": "b54dc152598b17aa857d89a12f0f12a47cd18c485014f752efb6be15e6aa96b4",
+      "browser": {
+        "version": "b54dc152598b17aa857d89a12f0f12a47cd18c485014f752efb6be15e6aa96b4",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a0-rest.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a0-play.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a0-echo.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a1-rest.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a1-play.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/a1-echo.jpg"
+        ]
+      },
+      "critique": "Lower bridge touched the controls. Opened paper margins and gave the drawn trees a taller reach.",
+      "next": "Try the entire sequence with a stylus on a tablet.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/layers-of-a-forest-diagram-jpg-6b6f2a-a.webp"
+    },
+    "b": {
+      "concept": "Raise a city of stained glass from a drifting shadow on a drafting table.",
+      "implementation": "implemented",
+      "version": "5d9891012df4954384ba8ef61033398c03d5f3f29d40aeb5ff82a8f6190b2733",
+      "browser": {
+        "version": "5d9891012df4954384ba8ef61033398c03d5f3f29d40aeb5ff82a8f6190b2733",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b0-rest.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b0-play.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b0-echo.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b1-rest.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b1-play.jpg",
+          "review/layers-of-a-forest-diagram-jpg-6b6f2a/b1-echo.jpg"
+        ]
+      },
+      "critique": "Small buildings read as pixels. Increased the plan scale and lifted the base.",
+      "next": "Evaluate the glass on a warm display.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/layers-of-a-forest-diagram-jpg-6b6f2a-b.webp"
+    },
+    "aIdea": "Slide the levels of a forest apart and propagate individual specimen trees between the floors.",
+    "bIdea": "Raise a city of stained glass from a drifting shadow on a drafting table."
+  },
+  {
+    "filename": "Light along a planetary horizon.jpg",
+    "id": "light-along-a-planetary-horizon-jpg-974203",
+    "size": [
+      1140,
+      2700
+    ],
+    "digest": "9f61aa990280ce8e237f1c23aaeeb3a75a42e8b0726c68e4fe00e15fb4e2dc98",
+    "observation": "A planet clips the entire left edge. White eruptions rhyme with a much fainter second body high on the right. Keep the craft minuscule while the atmosphere answers.",
+    "a": {
+      "concept": "Tug on one tiny satellite and pull a solar prominence from the edge of a world.",
+      "implementation": "implemented",
+      "version": "e459a535a3ad00379bb99654a62ed9dfcf6bab28a5eadfcaa83ed252cd7ee747",
+      "browser": {
+        "version": "e459a535a3ad00379bb99654a62ed9dfcf6bab28a5eadfcaa83ed252cd7ee747",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/light-along-a-planetary-horizon-jpg-974203/a0-rest.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/a0-play.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/a0-echo.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/a1-rest.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/a1-play.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/a1-echo.jpg"
+        ]
+      },
+      "critique": "Dense light obscured the satellite. Shortened and thinned the loops and narrowed the sampling seam.",
+      "next": "Check the faintest loops on a low brightness screen.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/light-along-a-planetary-horizon-jpg-974203-a.webp"
+    },
+    "b": {
+      "concept": "Part two basalt walls with a blade of winter light and watch the floor remember their shadows.",
+      "implementation": "implemented",
+      "version": "952214bdfc33e92d043b6144895c6655f16a1037241e384bdbbd08e0cbcf29d4",
+      "browser": {
+        "version": "952214bdfc33e92d043b6144895c6655f16a1037241e384bdbbd08e0cbcf29d4",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/light-along-a-planetary-horizon-jpg-974203/b0-rest.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/b0-play.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/b0-echo.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/b1-rest.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/b1-play.jpg",
+          "review/light-along-a-planetary-horizon-jpg-974203/b1-echo.jpg"
+        ]
+      },
+      "critique": "The tiny pilgrim almost vanished in the slit. Widened the first opening and enlarged the head.",
+      "next": "Test how long a viewer takes to notice the pilgrim.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/light-along-a-planetary-horizon-jpg-974203-b.webp"
+    },
+    "aIdea": "Tug on one tiny satellite and pull a solar prominence from the edge of a world.",
+    "bIdea": "Part two basalt walls with a blade of winter light and watch the floor remember their shadows."
+  },
+  {
+    "filename": "Orbital paths above a crater.png",
+    "id": "orbital-paths-above-a-crater-png-a9de90",
+    "size": [
+      813,
+      650
+    ],
+    "digest": "b20f5521ec06b6c6c7e637f3edf18dedd4bc44786cfb94caad3012a101b94851",
+    "observation": "The white chart floats without a shadow over a grey pool. Little arrowheads turn into four-point stars. Hold the ridgeline while the diagram falls into its own reflection.",
+    "a": {
+      "concept": "Sink a floating star chart into the crater and stir the reflected orbits like mercury.",
+      "implementation": "implemented",
+      "version": "8454f209dfcfb1120c9baae966cf80c6f5aa73079aaf6056e8fb5bd24e62230f",
+      "browser": {
+        "version": "8454f209dfcfb1120c9baae966cf80c6f5aa73079aaf6056e8fb5bd24e62230f",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/orbital-paths-above-a-crater-png-a9de90/a0-rest.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/a0-play.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/a0-echo.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/a1-rest.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/a1-play.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/a1-echo.jpg"
+        ]
+      },
+      "critique": "The diagram skimmed the horizon and the pool stayed opaque. Lowered the last orbit and increased the jump in reflection contrast.",
+      "next": "Compare the glints on a reflective screen.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/orbital-paths-above-a-crater-png-a9de90-a.webp"
+    },
+    "b": {
+      "concept": "Pull a red thread out of a continuous porcelain knot without ever finding its ends.",
+      "implementation": "implemented",
+      "version": "78a99170e8277826e9afe11bb126732f421df292c3889270f70b7b2d2a247b65",
+      "browser": {
+        "version": "78a99170e8277826e9afe11bb126732f421df292c3889270f70b7b2d2a247b65",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/orbital-paths-above-a-crater-png-a9de90/b0-rest.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/b0-play.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/b0-echo.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/b1-rest.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/b1-play.jpg",
+          "review/orbital-paths-above-a-crater-png-a9de90/b1-echo.jpg"
+        ]
+      },
+      "critique": "The cord showed joins through two attempts. Built a continuous mesh around a projected trefoil and separated the travelling thread from its surface.",
+      "next": "Consider a pressure-sensitive draw on pen displays.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/orbital-paths-above-a-crater-png-a9de90-b.webp"
+    },
+    "aIdea": "Sink a floating star chart into the crater and stir the reflected orbits like mercury.",
+    "bIdea": "Pull a red thread out of a continuous porcelain knot without ever finding its ends."
+  },
+  {
+    "filename": "Particle clusters in a circular display.png",
+    "id": "particle-clusters-in-a-circular-display-png-3bb8d7",
+    "size": [
+      1400,
+      784
+    ],
+    "digest": "6175190cb13de064d157b65c07718ca7c8190da99d2393dc6ed84b3d82130d51",
+    "observation": "A cloud of black dependencies obscures several translucent bubbles. The numbered word pairs and the chapter sit outside the storm. Keep the page registered and let punctuation escape.",
+    "a": {
+      "concept": "Siphon type from the margins of a printed network and build a new trembling cell.",
+      "implementation": "implemented",
+      "version": "052aa94ed88e734b4b8399ca3fec7ec324de8f66659a7adf076640f2742d1460",
+      "browser": {
+        "version": "052aa94ed88e734b4b8399ca3fec7ec324de8f66659a7adf076640f2742d1460",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a0-rest.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a0-play.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a0-echo.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a1-rest.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a1-play.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/a1-echo.jpg"
+        ]
+      },
+      "critique": "At high magnification the cell swallowed a whole paragraph. Restricted its diameter and gave its edges more charge.",
+      "next": "Try larger Cyrillic text fragments at tablet scale.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/particle-clusters-in-a-circular-display-png-3bb8d7-a.webp"
+    },
+    "b": {
+      "concept": "Wind whole lines of moving type around a fingertip until the chapter runs backwards.",
+      "implementation": "implemented",
+      "version": "9af5f020f68a52ad60ca2e924c516e605e83d387f1db565f8134639bfc4d7113",
+      "browser": {
+        "version": "9af5f020f68a52ad60ca2e924c516e605e83d387f1db565f8134639bfc4d7113",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b0-rest.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b0-play.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b0-echo.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b1-rest.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b1-play.jpg",
+          "review/particle-clusters-in-a-circular-display-png-3bb8d7/b1-echo.jpg"
+        ]
+      },
+      "critique": "Two flights of birds duplicated the final landscape. Rebuilt the scene out of flowing letterpress lines and a local vortex that reverses the type.",
+      "next": "Compare clockwise and anticlockwise sweeps with a reader.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/particle-clusters-in-a-circular-display-png-3bb8d7-b.webp"
+    },
+    "aIdea": "Siphon type from the margins of a printed network and build a new trembling cell.",
+    "bIdea": "Wind whole lines of moving type around a fingertip until the chapter runs backwards."
+  },
+  {
+    "filename": "Particle peak with data plots.png",
+    "id": "particle-peak-with-data-plots-png-7557d4",
+    "size": [
+      1147,
+      1944
+    ],
+    "digest": "ca3279bcbad446e4531cc588d3d8b89c87ce01951911c8c590c67868d3e1ea95",
+    "observation": "The bright mountain trails individual dots into a sharp ghost spire. Below it a quiet graph repeats the same contour. Keep the numerals steady while the grains fall.",
+    "a": {
+      "concept": "Pour a mountain through its own seismograph and watch the displaced peak build a second summit.",
+      "implementation": "implemented",
+      "version": "1b0778ef56734ad90c45b06a504ac824aef834c0753831699958bb0714104038",
+      "browser": {
+        "version": "1b0778ef56734ad90c45b06a504ac824aef834c0753831699958bb0714104038",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/particle-peak-with-data-plots-png-7557d4/a0-rest.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/a0-play.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/a0-echo.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/a1-rest.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/a1-play.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/a1-echo.jpg"
+        ]
+      },
+      "critique": "The sediment fell past the chart too soon. Shortened its fall and raised the signal in the wings.",
+      "next": "Test the grain at projection scale.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/particle-peak-with-data-plots-png-7557d4-a.webp"
+    },
+    "b": {
+      "concept": "Bend the bass line of a black and yellow score until it becomes a canyon you can fall through.",
+      "implementation": "implemented",
+      "version": "d34fcba06cf44df9653c7e474146f78c64a0efbbf91b60852a8cbf17cca1ab63",
+      "browser": {
+        "version": "d34fcba06cf44df9653c7e474146f78c64a0efbbf91b60852a8cbf17cca1ab63",
+        "stamp": "2026-12-22T18:53:31.157Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/particle-peak-with-data-plots-png-7557d4/b0-rest.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/b0-play.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/b0-echo.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/b1-rest.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/b1-play.jpg",
+          "review/particle-peak-with-data-plots-png-7557d4/b1-echo.jpg"
+        ]
+      },
+      "critique": "The bands crossed too early, especially on a phone. Widened the central opening and added weight at the rim.",
+      "next": "Check for moiré on a 4K display.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/particle-peak-with-data-plots-png-7557d4-b.webp"
+    },
+    "aIdea": "Pour a mountain through its own seismograph and watch the displaced peak build a second summit.",
+    "bIdea": "Bend the bass line of a black and yellow score until it becomes a canyon you can fall through."
+  },
+  {
+    "filename": "Radial dashboard.jpg",
+    "id": "radial-dashboard-jpg-d8c722",
+    "size": [
+      1280,
+      1600
+    ],
+    "digest": "94610023b0ee180fb4bed915ff3a0b1ad1ffb3ac1a4c81a932d28d105f262d64",
+    "observation": "The focal plane touches May and dissolves into rain on black felt. Rose points perch on dotted orbits and a tiny week code crosses the date column. Let the dates move beneath a fixed needle.",
+    "a": {
+      "concept": "Pull one date out of the calendar until all the events of May travel down its groove.",
+      "implementation": "implemented",
+      "version": "fad2da2d3a1432eceeed922d333e4ed7cfa5c97e1a8af26cba605bcb236dd5f6",
+      "browser": {
+        "version": "fad2da2d3a1432eceeed922d333e4ed7cfa5c97e1a8af26cba605bcb236dd5f6",
+        "stamp": "2026-12-22T18:49:15.720Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/radial-dashboard-jpg-d8c722/a0-rest.jpg",
+          "review/radial-dashboard-jpg-d8c722/a0-play.jpg",
+          "review/radial-dashboard-jpg-d8c722/a0-echo.jpg",
+          "review/radial-dashboard-jpg-d8c722/a1-rest.jpg",
+          "review/radial-dashboard-jpg-d8c722/a1-play.jpg",
+          "review/radial-dashboard-jpg-d8c722/a1-echo.jpg"
+        ]
+      },
+      "critique": "The month fractured into unreadable shards. Narrowed the optical strip and reduced its distortion. The ten-second comparison led to a second stage where the calendar opens into a dial.",
+      "next": "Observe first-time discovery of the date wheel.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/radial-dashboard-jpg-d8c722-a.webp"
+    },
+    "b": {
+      "concept": "Wind a year into a rose-gold escapement and slip a day by spinning it backwards.",
+      "implementation": "implemented",
+      "version": "6fe5b39b4580b0df46ff32f1506a56ed8ad4e19e870b934053d4af00780f34ae",
+      "browser": {
+        "version": "6fe5b39b4580b0df46ff32f1506a56ed8ad4e19e870b934053d4af00780f34ae",
+        "stamp": "2026-12-22T18:49:15.720Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/radial-dashboard-jpg-d8c722/b0-rest.jpg",
+          "review/radial-dashboard-jpg-d8c722/b0-play.jpg",
+          "review/radial-dashboard-jpg-d8c722/b0-echo.jpg",
+          "review/radial-dashboard-jpg-d8c722/b1-rest.jpg",
+          "review/radial-dashboard-jpg-d8c722/b1-play.jpg",
+          "review/radial-dashboard-jpg-d8c722/b1-echo.jpg"
+        ]
+      },
+      "critique": "The face was small on phones and winding felt heavy. Expanded the phone radius and increased torque.",
+      "next": "Compare winding speed using a physical trackpad.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/radial-dashboard-jpg-d8c722-b.webp"
+    },
+    "aIdea": "Pull one date out of the calendar until all the events of May travel down its groove.",
+    "bIdea": "Wind a year into a rose-gold escapement and slip a day by spinning it backwards."
+  },
+  {
+    "filename": "Rocket with a particle trail.jpg",
+    "id": "rocket-with-a-particle-trail-jpg-25cc55",
+    "size": [
+      736,
+      1308
+    ],
+    "digest": "8be7c194029f1abc7995202a0a589ac1eecd10d45c5cf9ad7e56f5b0fac7e7de",
+    "observation": "Smoke turns into a granular mountain in negative space. An undersized dark nose emerges just above a white flame. Pin the low plume and release its upper grains.",
+    "a": {
+      "concept": "Scrub a launch by drawing the rocket away from its own frozen smoke.",
+      "implementation": "implemented",
+      "version": "d1f50ca5f69966a9be1624a7e39465dadc8bc409e7559fbdf625e07f5e3e5659",
+      "browser": {
+        "version": "d1f50ca5f69966a9be1624a7e39465dadc8bc409e7559fbdf625e07f5e3e5659",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a0-rest.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a0-play.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a0-echo.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a1-rest.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a1-play.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/a1-echo.jpg"
+        ]
+      },
+      "critique": "The left edge of the launch was cut square and the nose touched the ceiling. Feathered the foot and gave the launch a shorter stroke.",
+      "next": "Assess the smoke at minimum brightness.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/rocket-with-a-particle-trail-jpg-25cc55-a.webp"
+    },
+    "b": {
+      "concept": "Blow out a white dandelion and steer each seed through a scarlet updraft.",
+      "implementation": "implemented",
+      "version": "39635240bdb472de5d53531cfd49f0c2a57068b1ccd518e68793bb26d110d26a",
+      "browser": {
+        "version": "39635240bdb472de5d53531cfd49f0c2a57068b1ccd518e68793bb26d110d26a",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b0-rest.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b0-play.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b0-echo.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b1-rest.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b1-play.jpg",
+          "review/rocket-with-a-particle-trail-jpg-25cc55/b1-echo.jpg"
+        ]
+      },
+      "critique": "The gust emptied the whole seed head at once. Kept several filaments attached longer.",
+      "next": "Watch how slowly a viewer blows off the last seeds.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/rocket-with-a-particle-trail-jpg-25cc55-b.webp"
+    },
+    "aIdea": "Scrub a launch by drawing the rocket away from its own frozen smoke.",
+    "bIdea": "Blow out a white dandelion and steer each seed through a scarlet updraft."
+  },
+  {
+    "filename": "Spine scan in mist.jpg",
+    "id": "spine-scan-in-mist-jpg-3dd054",
+    "size": [
+      736,
+      368
+    ],
+    "digest": "39781f9afc449cd5ad9659152fc342877015827d625f728bcfee9b39e5ce14bb",
+    "observation": "The phantom profile is less solid than its luminous green cord. Seven index points and an isolated L float in the grey. Let the joints bend while the skull resists.",
+    "a": {
+      "concept": "Write a thought down the vertebrae and make an X-ray breathe at the point of contact.",
+      "implementation": "implemented",
+      "version": "520e202671036eb844496b87d1e363bb282f694c88ea4ae575a90d03014d50c6",
+      "browser": {
+        "version": "520e202671036eb844496b87d1e363bb282f694c88ea4ae575a90d03014d50c6",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/spine-scan-in-mist-jpg-3dd054/a0-rest.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/a0-play.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/a0-echo.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/a1-rest.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/a1-play.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/a1-echo.jpg"
+        ]
+      },
+      "critique": "The phone had a long stretched neck above the skull. Moved closer to the specimen and dissolved the ends into mist.",
+      "next": "Look for banding in the mist on a phone.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/spine-scan-in-mist-jpg-3dd054-a.webp"
+    },
+    "b": {
+      "concept": "Grow a ladder of translucent samaras from a single green nerve, then turn it in the wind.",
+      "implementation": "implemented",
+      "version": "69aa9cb52a8c1694192aa2c6e9d13f159c2cb8aafdf31e80d83d0067645cb881",
+      "browser": {
+        "version": "69aa9cb52a8c1694192aa2c6e9d13f159c2cb8aafdf31e80d83d0067645cb881",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/spine-scan-in-mist-jpg-3dd054/b0-rest.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/b0-play.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/b0-echo.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/b1-rest.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/b1-play.jpg",
+          "review/spine-scan-in-mist-jpg-3dd054/b1-echo.jpg"
+        ]
+      },
+      "critique": "The top and bottom leaf pairs clipped the edges. Shortened the rachis and softened its tips.",
+      "next": "Compare leaf transparency on an outdoor screen.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/spine-scan-in-mist-jpg-3dd054-b.webp"
+    },
+    "aIdea": "Write a thought down the vertebrae and make an X-ray breathe at the point of contact.",
+    "bIdea": "Grow a ladder of translucent samaras from a single green nerve, then turn it in the wind."
+  },
+  {
+    "filename": "Sunlit clouds against a dark sky.jpg",
+    "id": "sunlit-clouds-against-a-dark-sky-jpg-c078d3",
+    "size": [
+      1024,
+      2048
+    ],
+    "digest": "d4829497cb5f4f21c99c85b6f018c093e0779f9afcf9277d05d97a3b39191adc",
+    "observation": "The cloud lip burns at the edges and darkens to bruise grey. Stars concentrate above the open wedge between two banks. Pin the highlights while someone draws in the gap.",
+    "a": {
+      "concept": "Sew stars together and dip their reflected light into the bright edges of clouds.",
+      "implementation": "implemented",
+      "version": "d483a5feba6bf2f66bf1ffdfdd8c20c44cce6c4384e94395a34f0ec81c0dfa70",
+      "browser": {
+        "version": "d483a5feba6bf2f66bf1ffdfdd8c20c44cce6c4384e94395a34f0ec81c0dfa70",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a0-rest.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a0-play.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a0-echo.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a1-rest.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a1-play.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/a1-echo.jpg"
+        ]
+      },
+      "critique": "The constellation seldom reached more than two stars. Added a second thread that remembers the actual drawing for seven seconds.",
+      "next": "Try drawing a familiar constellation on a tablet.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/sunlit-clouds-against-a-dark-sky-jpg-c078d3-a.webp"
+    },
+    "b": {
+      "concept": "Make a white night-blooming flower open where the darkness is deepest and shed its luminous pollen.",
+      "implementation": "implemented",
+      "version": "0c19ca27ca8659cdc81ff1abbc4abf7fa91cae46d832b4e70efc94abf919cd08",
+      "browser": {
+        "version": "0c19ca27ca8659cdc81ff1abbc4abf7fa91cae46d832b4e70efc94abf919cd08",
+        "stamp": "2026-12-22T18:46:29.735Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b0-rest.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b0-play.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b0-echo.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b1-rest.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b1-play.jpg",
+          "review/sunlit-clouds-against-a-dark-sky-jpg-c078d3/b1-echo.jpg"
+        ]
+      },
+      "critique": "The open flower flattened into a disk. Staggered the tips by layer and darkened the bases.",
+      "next": "Check petal highlights on a bright display.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/sunlit-clouds-against-a-dark-sky-jpg-c078d3-b.webp"
+    },
+    "aIdea": "Sew stars together and dip their reflected light into the bright edges of clouds.",
+    "bIdea": "Make a white night-blooming flower open where the darkness is deepest and shed its luminous pollen."
+  },
+  {
+    "filename": "Tracking markers over a landscape.jpg",
+    "id": "tracking-markers-over-a-landscape-jpg-8adae1",
+    "size": [
+      849,
+      1024
+    ],
+    "digest": "40e6d4df58a1e9ffd4a7eabaeaae5110e18ebef193d0863ad967bb87056c98f4",
+    "observation": "Read the flock from left to right, then follow a red joint from the boxed goose to the two eggs in the corner. Leave the wetland static and change the flight paths.",
+    "a": {
+      "concept": "Herd the birds beyond their tracking boxes and make the joint diagram follow a different leader.",
+      "implementation": "implemented",
+      "version": "f7fd88f396cd1891ee3d9682890bef767eb80c9defb7d5dc5e176789abc4beeb",
+      "browser": {
+        "version": "f7fd88f396cd1891ee3d9682890bef767eb80c9defb7d5dc5e176789abc4beeb",
+        "stamp": "2026-12-22T18:54:38.094Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a0-rest.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a0-play.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a0-echo.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a1-rest.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a1-play.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/a1-echo.jpg"
+        ]
+      },
+      "critique": "The tracked flock hid in the source annotations. Added a single wing diagram at the hand and more legible tracking points.",
+      "next": "Compare the tracking boxes on a very wide projection.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/tracking-markers-over-a-landscape-jpg-8adae1-a.webp"
+    },
+    "b": {
+      "concept": "Pull a gallop out of a strip of contact prints and reverse time by leading the horse backwards.",
+      "implementation": "implemented",
+      "version": "5974f5c946e6f9875bdd50d29f918997eaf773dac51662ec13edb943dad576be",
+      "browser": {
+        "version": "5974f5c946e6f9875bdd50d29f918997eaf773dac51662ec13edb943dad576be",
+        "stamp": "2026-12-22T18:54:38.094Z",
+        "dimensions": [
+          [
+            1280,
+            800
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "gesture": "Press, reverse across both axes, hold, release, switch and return",
+        "evidence": [
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b0-rest.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b0-play.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b0-echo.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b1-rest.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b1-play.jpg",
+          "review/tracking-markers-over-a-landscape-jpg-8adae1/b1-echo.jpg"
+        ]
+      },
+      "critique": "Hooves passed through the floor when the torso rose. Compensated for body motion, rounded the muzzle and adjusted the reach of the knees.",
+      "next": "Compare the paper strip and gallop side by side in slow motion.",
+      "inspection": "Compared desktop and phone at rest, during contact and following release. Inspected timed sequence and collection.",
+      "motion": "review/motion/tracking-markers-over-a-landscape-jpg-8adae1-b.webp"
+    },
+    "aIdea": "Herd the birds beyond their tracking boxes and make the joint diagram follow a different leader.",
+    "bIdea": "Pull a gallop out of a strip of contact prints and reverse time by leading the horse backwards."
+  }
+]

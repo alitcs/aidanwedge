@@ -1,0 +1,15 @@
+**
+!package*.json
+!tsconfig.json
+!vite.config.ts
+!server/**
+!web/**
+!seed/**
+!public/fonts/**
+!public/media/*.jpg
+!public/media/desktop.webp
+!public/media/phone.webp
+!public/media/film-title.webp
+!public/media/luna.webp
+!public/media/perfect-blue.webp
+!public/media/retrospective.webp
